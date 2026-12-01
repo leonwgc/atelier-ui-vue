@@ -1,0 +1,1010 @@
+[
+  {
+    "name": "Button",
+    "slug": "button",
+    "module": "button",
+    "groupZh": "布局与基础",
+    "group": "Foundations",
+    "zh": "按钮",
+    "icon": "◉"
+  },
+  {
+    "name": "Alert",
+    "slug": "alert",
+    "module": "alert",
+    "groupZh": "反馈",
+    "group": "Feedback",
+    "zh": "提示",
+    "icon": "ⓘ"
+  },
+  {
+    "name": "Tag",
+    "slug": "tag",
+    "module": "tag",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "标签",
+    "icon": "◇"
+  },
+  {
+    "name": "Badge",
+    "slug": "badge",
+    "module": "badge",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "徽标",
+    "icon": "●"
+  },
+  {
+    "name": "Avatar",
+    "slug": "avatar",
+    "module": "avatar",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "头像",
+    "icon": "◌"
+  },
+  {
+    "name": "Card",
+    "slug": "card",
+    "module": "card",
+    "groupZh": "布局与基础",
+    "group": "Foundations",
+    "zh": "卡片",
+    "icon": "▢"
+  },
+  {
+    "name": "Empty",
+    "slug": "empty",
+    "module": "empty",
+    "groupZh": "反馈",
+    "group": "Feedback",
+    "zh": "空状态",
+    "icon": "◌"
+  },
+  {
+    "name": "Divider",
+    "slug": "divider",
+    "module": "divider",
+    "groupZh": "布局与基础",
+    "group": "Foundations",
+    "zh": "分割线",
+    "icon": "―"
+  },
+  {
+    "name": "Progress",
+    "slug": "progress",
+    "module": "progress",
+    "groupZh": "反馈",
+    "group": "Feedback",
+    "zh": "进度条",
+    "icon": "▰"
+  },
+  {
+    "name": "Result",
+    "slug": "result",
+    "module": "result",
+    "groupZh": "反馈",
+    "group": "Feedback",
+    "zh": "结果",
+    "icon": "✓"
+  },
+  {
+    "name": "Skeleton",
+    "slug": "skeleton",
+    "module": "skeleton",
+    "groupZh": "反馈",
+    "group": "Feedback",
+    "zh": "骨架屏",
+    "icon": "▤"
+  },
+  {
+    "name": "Spin",
+    "slug": "spin",
+    "module": "spin",
+    "groupZh": "反馈",
+    "group": "Feedback",
+    "zh": "加载中",
+    "icon": "◌"
+  },
+  {
+    "name": "ConfigProvider",
+    "slug": "config-provider",
+    "module": "config-provider",
+    "groupZh": "布局与基础",
+    "group": "Foundations",
+    "zh": "全局化配置",
+    "icon": "⚙"
+  },
+  {
+    "name": "App",
+    "slug": "app",
+    "module": "app",
+    "groupZh": "布局与基础",
+    "group": "Foundations",
+    "zh": "应用上下文",
+    "icon": "▣"
+  },
+  {
+    "name": "Icon",
+    "slug": "icon",
+    "module": "icon",
+    "groupZh": "布局与基础",
+    "group": "Foundations",
+    "zh": "图标",
+    "icon": "✦"
+  },
+  {
+    "name": "Typography",
+    "slug": "typography",
+    "module": "typography",
+    "groupZh": "布局与基础",
+    "group": "Foundations",
+    "zh": "排版",
+    "icon": "T"
+  },
+  {
+    "name": "Layout",
+    "slug": "layout",
+    "module": "layout",
+    "groupZh": "布局与基础",
+    "group": "Foundations",
+    "zh": "布局",
+    "icon": "▤"
+  },
+  {
+    "name": "Flex",
+    "slug": "flex",
+    "module": "flex",
+    "groupZh": "布局与基础",
+    "group": "Foundations",
+    "zh": "弹性布局",
+    "icon": "↔"
+  },
+  {
+    "name": "Space",
+    "slug": "space",
+    "module": "space",
+    "groupZh": "布局与基础",
+    "group": "Foundations",
+    "zh": "间距",
+    "icon": "↔"
+  },
+  {
+    "name": "Grid",
+    "slug": "grid",
+    "module": "grid",
+    "groupZh": "布局与基础",
+    "group": "Foundations",
+    "zh": "栅格",
+    "icon": "▦"
+  },
+  {
+    "name": "Affix",
+    "slug": "affix",
+    "module": "affix",
+    "groupZh": "布局与基础",
+    "group": "Foundations",
+    "zh": "固钉",
+    "icon": "⌖"
+  },
+  {
+    "name": "FloatButton",
+    "slug": "float-button",
+    "module": "float-button",
+    "groupZh": "布局与基础",
+    "group": "Foundations",
+    "zh": "悬浮按钮",
+    "icon": "↗"
+  },
+  {
+    "name": "FloatButtonGroup",
+    "slug": "float-button-group",
+    "module": "float-button",
+    "groupZh": "布局与基础",
+    "group": "Foundations",
+    "zh": "",
+    "icon": "◇"
+  },
+  {
+    "name": "BackTop",
+    "slug": "back-top",
+    "module": "float-button",
+    "groupZh": "布局与基础",
+    "group": "Foundations",
+    "zh": "",
+    "icon": "◇"
+  },
+  {
+    "name": "ButtonLoading",
+    "slug": "button-loading",
+    "module": "button",
+    "groupZh": "布局与基础",
+    "group": "Foundations",
+    "zh": "",
+    "icon": "◇"
+  },
+  {
+    "name": "Input",
+    "slug": "input",
+    "module": "input",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "输入",
+    "icon": "▤"
+  },
+  {
+    "name": "Textarea",
+    "slug": "textarea",
+    "module": "textarea",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "多行输入",
+    "icon": "▤"
+  },
+  {
+    "name": "InputSearch",
+    "slug": "input-search",
+    "module": "input-search",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "搜索框",
+    "icon": "⌕"
+  },
+  {
+    "name": "InputPassword",
+    "slug": "input-password",
+    "module": "input-password",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "密码框",
+    "icon": "∗"
+  },
+  {
+    "name": "InputNumber",
+    "slug": "input-number",
+    "module": "input-number",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "数字输入框",
+    "icon": "#"
+  },
+  {
+    "name": "InputOTP",
+    "slug": "input-otp",
+    "module": "input-otp",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "验证码输入",
+    "icon": "▦"
+  },
+  {
+    "name": "Checkbox",
+    "slug": "checkbox",
+    "module": "checkbox",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "复选框",
+    "icon": "☑"
+  },
+  {
+    "name": "Radio",
+    "slug": "radio",
+    "module": "radio",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "单选框",
+    "icon": "◉"
+  },
+  {
+    "name": "CheckboxGroup",
+    "slug": "checkbox-group",
+    "module": "checkbox",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "",
+    "icon": "◇"
+  },
+  {
+    "name": "RadioGroup",
+    "slug": "radio-group",
+    "module": "radio",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "",
+    "icon": "◇"
+  },
+  {
+    "name": "Switch",
+    "slug": "switch",
+    "module": "switch",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "开关",
+    "icon": "◐"
+  },
+  {
+    "name": "Select",
+    "slug": "select",
+    "module": "select",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "选择器",
+    "icon": "⌄"
+  },
+  {
+    "name": "AutoComplete",
+    "slug": "auto-complete",
+    "module": "auto-complete",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "自动完成",
+    "icon": "⌕"
+  },
+  {
+    "name": "Cascader",
+    "slug": "cascader",
+    "module": "cascader",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "级联选择",
+    "icon": "⋯"
+  },
+  {
+    "name": "TreeSelect",
+    "slug": "tree-select",
+    "module": "tree-select",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "树选择",
+    "icon": "⌥"
+  },
+  {
+    "name": "ColorPicker",
+    "slug": "color-picker",
+    "module": "color-picker",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "颜色选择器",
+    "icon": "◉"
+  },
+  {
+    "name": "DatePicker",
+    "slug": "date-picker",
+    "module": "date-picker",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "日期选择",
+    "icon": "▦"
+  },
+  {
+    "name": "DateRangePicker",
+    "slug": "date-range-picker",
+    "module": "date-picker",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "",
+    "icon": "◇"
+  },
+  {
+    "name": "MultipleDatePicker",
+    "slug": "multiple-date-picker",
+    "module": "date-picker",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "",
+    "icon": "◇"
+  },
+  {
+    "name": "TimePicker",
+    "slug": "time-picker",
+    "module": "time-picker",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "时间选择",
+    "icon": "◷"
+  },
+  {
+    "name": "TimeRangePicker",
+    "slug": "time-range-picker",
+    "module": "time-picker",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "",
+    "icon": "◇"
+  },
+  {
+    "name": "GradientPicker",
+    "slug": "gradient-picker",
+    "module": "color-picker",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "",
+    "icon": "◇"
+  },
+  {
+    "name": "Mentions",
+    "slug": "mentions",
+    "module": "mentions",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "提及",
+    "icon": "@"
+  },
+  {
+    "name": "Rate",
+    "slug": "rate",
+    "module": "rate",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "评分",
+    "icon": "★"
+  },
+  {
+    "name": "Segmented",
+    "slug": "segmented",
+    "module": "segmented",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "分段控制器",
+    "icon": "◧"
+  },
+  {
+    "name": "Slider",
+    "slug": "slider",
+    "module": "slider",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "滑动输入条",
+    "icon": "━"
+  },
+  {
+    "name": "Transfer",
+    "slug": "transfer",
+    "module": "transfer",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "穿梭框",
+    "icon": "⇄"
+  },
+  {
+    "name": "Upload",
+    "slug": "upload",
+    "module": "upload",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "上传",
+    "icon": "↑"
+  },
+  {
+    "name": "Pagination",
+    "slug": "pagination",
+    "module": "pagination",
+    "groupZh": "导航",
+    "group": "Navigation",
+    "zh": "分页",
+    "icon": "⇄"
+  },
+  {
+    "name": "Tree",
+    "slug": "tree",
+    "module": "tree",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "树形控件",
+    "icon": "⋮"
+  },
+  {
+    "name": "Menu",
+    "slug": "menu",
+    "module": "menu",
+    "groupZh": "导航",
+    "group": "Navigation",
+    "zh": "导航菜单",
+    "icon": "☰"
+  },
+  {
+    "name": "Anchor",
+    "slug": "anchor",
+    "module": "anchor",
+    "groupZh": "导航",
+    "group": "Navigation",
+    "zh": "锚点",
+    "icon": "⚓"
+  },
+  {
+    "name": "Breadcrumb",
+    "slug": "breadcrumb",
+    "module": "breadcrumb",
+    "groupZh": "导航",
+    "group": "Navigation",
+    "zh": "面包屑",
+    "icon": "›"
+  },
+  {
+    "name": "Dropdown",
+    "slug": "dropdown",
+    "module": "dropdown",
+    "groupZh": "导航",
+    "group": "Navigation",
+    "zh": "下拉菜单",
+    "icon": "⌄"
+  },
+  {
+    "name": "Tabs",
+    "slug": "tabs",
+    "module": "tabs",
+    "groupZh": "导航",
+    "group": "Navigation",
+    "zh": "标签页",
+    "icon": "▥"
+  },
+  {
+    "name": "Collapse",
+    "slug": "collapse",
+    "module": "collapse",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "折叠面板",
+    "icon": "⌄"
+  },
+  {
+    "name": "Steps",
+    "slug": "steps",
+    "module": "steps",
+    "groupZh": "导航",
+    "group": "Navigation",
+    "zh": "步骤条",
+    "icon": "①"
+  },
+  {
+    "name": "Timeline",
+    "slug": "timeline",
+    "module": "timeline",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "时间轴",
+    "icon": "⋮"
+  },
+  {
+    "name": "Descriptions",
+    "slug": "descriptions",
+    "module": "descriptions",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "描述列表",
+    "icon": "☷"
+  },
+  {
+    "name": "Calendar",
+    "slug": "calendar",
+    "module": "calendar",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "日历",
+    "icon": "▦"
+  },
+  {
+    "name": "Carousel",
+    "slug": "carousel",
+    "module": "carousel",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "走马灯",
+    "icon": "▭"
+  },
+  {
+    "name": "List",
+    "slug": "list",
+    "module": "list",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "列表",
+    "icon": "☰"
+  },
+  {
+    "name": "Listy",
+    "slug": "listy",
+    "module": "listy",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "虚拟列表",
+    "icon": "≡"
+  },
+  {
+    "name": "Masonry",
+    "slug": "masonry",
+    "module": "masonry",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "瀑布流",
+    "icon": "▤"
+  },
+  {
+    "name": "QRCode",
+    "slug": "qrcode",
+    "module": "qrcode",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "二维码",
+    "icon": "▣"
+  },
+  {
+    "name": "Statistic",
+    "slug": "statistic",
+    "module": "statistic",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "统计数值",
+    "icon": "↗"
+  },
+  {
+    "name": "Countdown",
+    "slug": "countdown",
+    "module": "statistic",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "",
+    "icon": "◇"
+  },
+  {
+    "name": "Table",
+    "slug": "table",
+    "module": "table",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "表格",
+    "icon": "▦"
+  },
+  {
+    "name": "Image",
+    "slug": "image",
+    "module": "image",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "图片",
+    "icon": "▧"
+  },
+  {
+    "name": "ImagePreviewGroup",
+    "slug": "image-preview-group",
+    "module": "image",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "",
+    "icon": "◇"
+  },
+  {
+    "name": "Splitter",
+    "slug": "splitter",
+    "module": "splitter",
+    "groupZh": "布局与基础",
+    "group": "Foundations",
+    "zh": "分隔面板",
+    "icon": "◫"
+  },
+  {
+    "name": "Watermark",
+    "slug": "watermark",
+    "module": "watermark",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "水印",
+    "icon": "▧"
+  },
+  {
+    "name": "Tooltip",
+    "slug": "tooltip",
+    "module": "tooltip",
+    "groupZh": "反馈",
+    "group": "Feedback",
+    "zh": "文字提示",
+    "icon": "◉"
+  },
+  {
+    "name": "Popover",
+    "slug": "popover",
+    "module": "popover",
+    "groupZh": "反馈",
+    "group": "Feedback",
+    "zh": "气泡卡片",
+    "icon": "▱"
+  },
+  {
+    "name": "Popconfirm",
+    "slug": "popconfirm",
+    "module": "popconfirm",
+    "groupZh": "反馈",
+    "group": "Feedback",
+    "zh": "气泡确认框",
+    "icon": "✓"
+  },
+  {
+    "name": "Message",
+    "slug": "message",
+    "module": "message",
+    "groupZh": "反馈",
+    "group": "Feedback",
+    "zh": "全局提示",
+    "icon": "·"
+  },
+  {
+    "name": "Notification",
+    "slug": "notification",
+    "module": "notification",
+    "groupZh": "反馈",
+    "group": "Feedback",
+    "zh": "通知提醒",
+    "icon": "▣"
+  },
+  {
+    "name": "Modal",
+    "slug": "modal",
+    "module": "modal",
+    "groupZh": "反馈",
+    "group": "Feedback",
+    "zh": "弹窗",
+    "icon": "▣"
+  },
+  {
+    "name": "Drawer",
+    "slug": "drawer",
+    "module": "drawer",
+    "groupZh": "反馈",
+    "group": "Feedback",
+    "zh": "抽屉",
+    "icon": "▣"
+  },
+  {
+    "name": "Tour",
+    "slug": "tour",
+    "module": "tour",
+    "groupZh": "反馈",
+    "group": "Feedback",
+    "zh": "漫游式引导",
+    "icon": "✧"
+  },
+  {
+    "name": "AnimatedList",
+    "slug": "animated-list",
+    "module": "animated-list",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "列表渐入",
+    "icon": "☷"
+  },
+  {
+    "name": "BlurFade",
+    "slug": "blur-fade",
+    "module": "blur-fade",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "模糊渐入",
+    "icon": "◌"
+  },
+  {
+    "name": "BorderBeam",
+    "slug": "border-beam",
+    "module": "border-beam",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "边框流光",
+    "icon": "✧"
+  },
+  {
+    "name": "Confetti",
+    "slug": "confetti",
+    "module": "confetti",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "庆祝粒子",
+    "icon": "✳"
+  },
+  {
+    "name": "Expand",
+    "slug": "expand",
+    "module": "expand",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "平滑展开",
+    "icon": "⌄"
+  },
+  {
+    "name": "FadeIn",
+    "slug": "fade-in",
+    "module": "fade-in",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "淡入",
+    "icon": "◦"
+  },
+  {
+    "name": "FlipCard",
+    "slug": "flip-card",
+    "module": "flip-card",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "翻转卡片",
+    "icon": "▣"
+  },
+  {
+    "name": "FlipIn",
+    "slug": "flip-in",
+    "module": "flip-in",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "翻转进入",
+    "icon": "⟳"
+  },
+  {
+    "name": "Glow",
+    "slug": "glow",
+    "module": "glow",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "柔光",
+    "icon": "✧"
+  },
+  {
+    "name": "HoverLift",
+    "slug": "hover-lift",
+    "module": "hover-lift",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "悬停抬升",
+    "icon": "⌃"
+  },
+  {
+    "name": "Marquee",
+    "slug": "marquee",
+    "module": "marquee",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "滚动展示",
+    "icon": "⇢"
+  },
+  {
+    "name": "NumberTicker",
+    "slug": "number-ticker",
+    "module": "number-ticker",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "数值滚动",
+    "icon": "↗"
+  },
+  {
+    "name": "Press",
+    "slug": "press",
+    "module": "press",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "按压反馈",
+    "icon": "●"
+  },
+  {
+    "name": "Pulse",
+    "slug": "pulse",
+    "module": "pulse",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "呼吸",
+    "icon": "◉"
+  },
+  {
+    "name": "ScaleIn",
+    "slug": "scale-in",
+    "module": "scale-in",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "缩放弹入",
+    "icon": "⊙"
+  },
+  {
+    "name": "ScrollReveal",
+    "slug": "scroll-reveal",
+    "module": "scroll-reveal",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "滚动显现",
+    "icon": "⌄"
+  },
+  {
+    "name": "Shake",
+    "slug": "shake",
+    "module": "shake",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "震动反馈",
+    "icon": "↔"
+  },
+  {
+    "name": "Shimmer",
+    "slug": "shimmer",
+    "module": "shimmer",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "流光",
+    "icon": "✧"
+  },
+  {
+    "name": "SlideIn",
+    "slug": "slide-in",
+    "module": "slide-in",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "滑入",
+    "icon": "⇲"
+  },
+  {
+    "name": "Stagger",
+    "slug": "stagger",
+    "module": "stagger",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "错峰动画",
+    "icon": "☷"
+  },
+  {
+    "name": "Transition",
+    "slug": "transition",
+    "module": "transition",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "单项过渡",
+    "icon": "↕"
+  },
+  {
+    "name": "TransitionGroup",
+    "slug": "transition-group",
+    "module": "transition-group",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "动态项过渡",
+    "icon": "⇅"
+  },
+  {
+    "name": "TypingAnimation",
+    "slug": "typing-animation",
+    "module": "typing-animation",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "打字效果",
+    "icon": "▏"
+  },
+  {
+    "name": "Wobble",
+    "slug": "wobble",
+    "module": "wobble",
+    "groupZh": "动效",
+    "group": "Motion",
+    "zh": "摇摆反馈",
+    "icon": "↝"
+  },
+  {
+    "name": "ListItem",
+    "slug": "list-item",
+    "module": "list",
+    "groupZh": "数据展示",
+    "group": "Data display",
+    "zh": "",
+    "icon": "◇"
+  },
+  {
+    "name": "Form",
+    "slug": "form",
+    "module": "form",
+    "groupZh": "数据录入",
+    "group": "Data entry",
+    "zh": "",
+    "icon": "◇"
+  },
+  {
+    "name": "Locale",
+    "slug": "locale",
+    "module": "locale",
+    "groupZh": "布局与基础",
+    "group": "Foundations",
+    "zh": "",
+    "icon": "◇"
+  }
+]

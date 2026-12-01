@@ -1,0 +1,3 @@
+.at-page-size { display: inline-flex; align-items: center; gap: var(--at-space-2); white-space: nowrap; }
+.at-page-size .at-field { min-inline-size: 4.25em; }
+.at-popup.at-page-size__popup { min-width: 5.5em; }

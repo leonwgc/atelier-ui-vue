@@ -1,0 +1,9 @@
+.at-timeline { margin: 0; padding: 0; list-style: none; }
+.at-timeline__item { position: relative; display: flex; gap: 13px; min-height: 54px; padding-bottom: 15px; }
+.at-timeline__dot { position: relative; z-index: 1; width: 9px; height: 9px; flex: 0 0 auto; margin: 5px 0 0 3px; border: 2px solid var(--at-color-primary); border-radius: 50%; background: var(--at-color-surface); }
+.at-timeline__line { position: absolute; top: 15px; bottom: -1px; left: 7px; width: 1px; background: var(--at-color-surface-muted); }
+.at-timeline__body { min-width: 0; }
+.at-timeline__label { display: block; margin: 0 0 4px; color: var(--at-color-muted); font-size: 11px; }
+.at-timeline__content { color: var(--at-color-subtle); font-size: 13px; line-height: 1.5; }
+.at-timeline__item--pending .at-timeline__dot { border-style: dashed; border-color: var(--at-color-border-strong); }
+.at-timeline__item--pending .at-timeline__content { color: var(--at-color-muted); }

@@ -1,0 +1,6 @@
+.at-field { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+.at-field__label { color: var(--at-color-subtle); font-size: var(--at-font-size-md); font-weight: 600; }
+.at-field__hint, .at-field__error { font-size: 14px; line-height: 1.5; }
+.at-field__hint { color: var(--at-color-muted); }
+.at-field__error { color: var(--at-color-danger); }
+.at-field__count { flex: none; margin-inline-start: auto; color: var(--at-color-muted); font-size: var(--at-font-size-sm); white-space: nowrap; }

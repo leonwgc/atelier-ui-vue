@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "source": "src/styles/theme.css",
+  "tokens": {
+    "color": {
+      "primary": {
+        "cssVariable": "--at-color-primary",
+        "type": "color",
+        "value": "#685cf6",
+        "darkValue": "#9a8cff"
+      },
+      "primaryHover": {
+        "cssVariable": "--at-color-primary-hover",
+        "type": "color",
+        "value": "#5749e5",
+        "darkValue": "#b0a5ff"
+      },
+      "primarySoft": {
+        "cssVariable": "--at-color-primary-soft",
+        "type": "color",
+        "value": "#f0efff",
+        "darkValue": "#302a50"
+      },
+      "text": {
+        "cssVariable": "--at-color-text",
+        "type": "color",
+        "value": "#222438",
+        "darkValue": "#edf0fa"
+      },
+      "subtle": {
+        "cssVariable": "--at-color-subtle",
+        "type": "color",
+        "value": "#697087",
+        "darkValue": "#b2b9cf"
+      },
+      "muted": {
+        "cssVariable": "--at-color-muted",
+        "type": "color",
+        "value": "#9298aa",
+        "darkValue": "#929cb5"
+      },
+      "border": {
+        "cssVariable": "--at-color-border",
+        "type": "color",
+        "value": "#e4e6ef",
+        "darkValue": "#34394f"
+      },
+      "borderStrong": {
+        "cssVariable": "--at-color-border-strong",
+        "type": "color",
+        "value": "#d1d4e1",
+        "darkValue": "#4b536e"
+      },
+      "surface": {
+        "cssVariable": "--at-color-surface",
+        "type": "color",
+        "value": "#ffffff",
+        "darkValue": "#1b1e2d"
+      },
+      "surfaceMuted": {
+        "cssVariable": "--at-color-surface-muted",
+        "type": "color",
+        "value": "#f7f8fb",
+        "darkValue": "#232737"
+      },
+      "danger": {
+        "cssVariable": "--at-color-danger",
+        "type": "color",
+        "value": "#d94d64",
+        "darkValue": "#ff8299"
+      },
+      "success": {
+        "cssVariable": "--at-color-success",
+        "type": "color",
+        "value": "#2f9472",
+        "darkValue": "#6bcea4"
+      },
+      "warning": {
+        "cssVariable": "--at-color-warning",
+        "type": "color",
+        "value": "#c98a29",
+        "darkValue": "#efbd70"
+      },
+      "info": {
+        "cssVariable": "--at-color-info",
+        "type": "color",
+        "value": "#42608d",
+        "darkValue": "#a4c3ff"
+      },
+      "onAccent": {
+        "cssVariable": "--at-color-on-accent",
+        "type": "color",
+        "value": "#ffffff",
+        "darkValue": "#15131f"
+      },
+      "primary-press": {
+        "cssVariable": "--at-color-primary-press",
+        "type": "color",
+        "value": "#493bd3",
+        "darkValue": "#8b7df0"
+      },
+      "info-hover": {
+        "cssVariable": "--at-color-info-hover",
+        "type": "color",
+        "value": "#334f79",
+        "darkValue": "#c2d7ff"
+      },
+      "divider": {
+        "cssVariable": "--at-color-divider",
+        "type": "color",
+        "value": "#e4e6ef",
+        "darkValue": "#34394f"
+      },
+      "disabled": {
+        "cssVariable": "--at-color-disabled",
+        "type": "color",
+        "value": "#9298aa",
+        "darkValue": "#929cb5"
+      },
+      "disabled-bg": {
+        "cssVariable": "--at-color-disabled-bg",
+        "type": "color",
+        "value": "#f7f8fb",
+        "darkValue": "#232737"
+      },
+      "disabled-border": {
+        "cssVariable": "--at-color-disabled-border",
+        "type": "color",
+        "value": "#e4e6ef",
+        "darkValue": "#34394f"
+      },
+      "hover": {
+        "cssVariable": "--at-color-hover",
+        "type": "color",
+        "value": "#f5f4ff",
+        "darkValue": "#2a2940"
+      },
+      "inverse": {
+        "cssVariable": "--at-color-inverse",
+        "type": "color",
+        "value": "#ffffff"
+      },
+      "inverse-surface": {
+        "cssVariable": "--at-color-inverse-surface",
+        "type": "color",
+        "value": "#222438",
+        "darkValue": "#34394f"
+      },
+      "overlay": {
+        "cssVariable": "--at-color-overlay",
+        "type": "color",
+        "value": "rgb(25 27 47 / 42%)",
+        "darkValue": "rgb(0 0 0 / 55%)"
+      },
+      "positive-text": {
+        "cssVariable": "--at-color-positive-text",
+        "type": "color",
+        "value": "#257459",
+        "darkValue": "#6bcea4"
+      },
+      "notice-text": {
+        "cssVariable": "--at-color-notice-text",
+        "type": "color",
+        "value": "#885c18",
+        "darkValue": "#efbd70"
+      }
+    },
+    "radius": {
+      "small": {
+        "cssVariable": "--at-radius-sm",
+        "type": "dimension",
+        "value": "8px"
+      },
+      "medium": {
+        "cssVariable": "--at-radius-md",
+        "type": "dimension",
+        "value": "11px"
+      },
+      "large": {
+        "cssVariable": "--at-radius-lg",
+        "type": "dimension",
+        "value": "16px"
+      }
+    },
+    "shadow": {
+      "small": {
+        "cssVariable": "--at-shadow-sm",
+        "type": "shadow",
+        "value": "0 2px 8px rgb(38 42 75 / 5%)",
+        "darkValue": "0 2px 8px rgb(0 0 0 / 24%)"
+      },
+      "modal": {
+        "cssVariable": "--at-shadow-modal",
+        "type": "shadow",
+        "value": "0 24px 80px rgb(28 30 57 / 22%)",
+        "darkValue": "0 24px 80px rgb(0 0 0 / 55%)"
+      }
+    },
+    "typography": {
+      "font": {
+        "cssVariable": "--at-font",
+        "type": "fontFamily",
+        "value": "'DM Sans', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+      }
+    },
+    "motion": {
+      "durationFast": {
+        "cssVariable": "--at-motion-fast",
+        "type": "duration",
+        "value": "140ms"
+      },
+      "durationBase": {
+        "cssVariable": "--at-motion-base",
+        "type": "duration",
+        "value": "200ms"
+      },
+      "durationSlow": {
+        "cssVariable": "--at-motion-slow",
+        "type": "duration",
+        "value": "280ms"
+      },
+      "easingStandard": {
+        "cssVariable": "--at-ease-standard",
+        "type": "cubicBezier",
+        "value": [
+          0.2,
+          0.7,
+          0.2,
+          1.0
+        ]
+      },
+      "easingEmphasized": {
+        "cssVariable": "--at-ease-emphasized",
+        "type": "cubicBezier",
+        "value": [
+          0.2,
+          0.85,
+          0.25,
+          1.0
+        ]
+      },
+      "transition": {
+        "cssVariable": "--at-transition",
+        "type": "transition",
+        "value": "var(--at-motion-base) var(--at-ease-standard)"
+      }
+    },
+    "foundation": {
+      "font-size-sm": {
+        "cssVariable": "--at-font-size-sm",
+        "type": "dimension",
+        "value": "12px"
+      },
+      "font-size-md": {
+        "cssVariable": "--at-font-size-md",
+        "type": "dimension",
+        "value": "14px"
+      },
+      "font-size-lg": {
+        "cssVariable": "--at-font-size-lg",
+        "type": "dimension",
+        "value": "16px"
+      },
+      "font-weight-medium": {
+        "cssVariable": "--at-font-weight-medium",
+        "type": "fontWeight",
+        "value": "500"
+      },
+      "line-height": {
+        "cssVariable": "--at-line-height",
+        "type": "number",
+        "value": "1.5"
+      },
+      "control-height-sm": {
+        "cssVariable": "--at-control-height-sm",
+        "type": "dimension",
+        "value": "32px"
+      },
+      "control-height-md": {
+        "cssVariable": "--at-control-height-md",
+        "type": "dimension",
+        "value": "40px"
+      },
+      "control-height-lg": {
+        "cssVariable": "--at-control-height-lg",
+        "type": "dimension",
+        "value": "48px"
+      },
+      "space-1": {
+        "cssVariable": "--at-space-1",
+        "type": "dimension",
+        "value": "4px"
+      },
+      "space-2": {
+        "cssVariable": "--at-space-2",
+        "type": "dimension",
+        "value": "8px"
+      },
+      "space-3": {
+        "cssVariable": "--at-space-3",
+        "type": "dimension",
+        "value": "12px"
+      },
+      "space-4": {
+        "cssVariable": "--at-space-4",
+        "type": "dimension",
+        "value": "16px"
+      },
+      "space-5": {
+        "cssVariable": "--at-space-5",
+        "type": "dimension",
+        "value": "24px"
+      },
+      "focus-ring": {
+        "cssVariable": "--at-focus-ring",
+        "type": "shadow",
+        "value": "0 0 0 2px color-mix(in srgb, var(--at-color-primary) 20%, transparent)"
+      },
+      "focus-ring-danger": {
+        "cssVariable": "--at-focus-ring-danger",
+        "type": "shadow",
+        "value": "0 0 0 2px color-mix(in srgb, var(--at-color-danger) 20%, transparent)"
+      }
+    }
+  }
+}

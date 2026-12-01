@@ -1,0 +1,5030 @@
+{
+  "Button": [
+    {
+      "name": "variant",
+      "type": "\"primary\" | \"secondary\" | \"tertiary\" | \"danger\" | \"ghost\""
+    },
+    {
+      "name": "size",
+      "type": "\"sm\" | \"md\" | \"lg\""
+    },
+    {
+      "name": "type",
+      "type": "\"button\" | \"submit\" | \"reset\""
+    },
+    {
+      "name": "loading",
+      "type": "boolean"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "fullWidth",
+      "type": "boolean"
+    },
+    {
+      "name": "#icon",
+      "type": "{}"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Alert": [
+    {
+      "name": "variant",
+      "type": "\"info\" | \"success\" | \"warning\" | \"error\""
+    },
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "closable",
+      "type": "boolean"
+    },
+    {
+      "name": "onClose",
+      "type": "(() => any)"
+    },
+    {
+      "name": "#title",
+      "type": "{}"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    },
+    {
+      "name": "#action",
+      "type": "{}"
+    }
+  ],
+  "Tag": [
+    {
+      "name": "variant",
+      "type": "\"primary\" | \"danger\" | \"success\" | \"warning\" | \"neutral\""
+    },
+    {
+      "name": "closable",
+      "type": "boolean"
+    },
+    {
+      "name": "onClose",
+      "type": "(() => any)"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Badge": [
+    {
+      "name": "count",
+      "type": "string | number"
+    },
+    {
+      "name": "dot",
+      "type": "boolean"
+    },
+    {
+      "name": "overflowCount",
+      "type": "number"
+    },
+    {
+      "name": "showZero",
+      "type": "boolean"
+    },
+    {
+      "name": "status",
+      "type": "\"success\" | \"warning\" | \"error\" | \"default\" | \"processing\""
+    },
+    {
+      "name": "text",
+      "type": "string"
+    },
+    {
+      "name": "#text",
+      "type": "{}"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    },
+    {
+      "name": "#count",
+      "type": "{}"
+    }
+  ],
+  "Avatar": [
+    {
+      "name": "src",
+      "type": "string"
+    },
+    {
+      "name": "shape",
+      "type": "\"circle\" | \"square\""
+    },
+    {
+      "name": "alt",
+      "type": "string"
+    },
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "size",
+      "type": "\"sm\" | \"md\" | \"lg\""
+    }
+  ],
+  "Card": [
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "extra",
+      "type": "string"
+    },
+    {
+      "name": "loading",
+      "type": "boolean"
+    },
+    {
+      "name": "hoverable",
+      "type": "boolean"
+    },
+    {
+      "name": "bordered",
+      "type": "boolean"
+    },
+    {
+      "name": "#title",
+      "type": "{}"
+    },
+    {
+      "name": "#extra",
+      "type": "{}"
+    },
+    {
+      "name": "#cover",
+      "type": "{}"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    },
+    {
+      "name": "#actions",
+      "type": "{}"
+    }
+  ],
+  "Empty": [
+    {
+      "name": "description",
+      "type": "string | null"
+    },
+    {
+      "name": "#image",
+      "type": "{}"
+    },
+    {
+      "name": "#description",
+      "type": "{}"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Divider": [
+    {
+      "name": "orientation",
+      "type": "\"horizontal\" | \"vertical\""
+    },
+    {
+      "name": "dashed",
+      "type": "boolean"
+    },
+    {
+      "name": "plain",
+      "type": "boolean"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Progress": [
+    {
+      "name": "percent",
+      "type": "number"
+    },
+    {
+      "name": "type",
+      "type": "\"circle\" | \"line\" | \"dashboard\""
+    },
+    {
+      "name": "status",
+      "type": "\"success\" | \"normal\" | \"active\" | \"exception\""
+    },
+    {
+      "name": "showInfo",
+      "type": "boolean"
+    },
+    {
+      "name": "strokeColor",
+      "type": "string"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "#label",
+      "type": "{}"
+    }
+  ],
+  "Result": [
+    {
+      "name": "status",
+      "type": "\"info\" | \"success\" | \"warning\" | \"error\" | \"404\" | \"500\""
+    },
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "subTitle",
+      "type": "string"
+    },
+    {
+      "name": "extra",
+      "type": "string"
+    },
+    {
+      "name": "#title",
+      "type": "{}"
+    },
+    {
+      "name": "#subTitle",
+      "type": "{}"
+    },
+    {
+      "name": "#extra",
+      "type": "{}"
+    }
+  ],
+  "Skeleton": [
+    {
+      "name": "loading",
+      "type": "boolean"
+    },
+    {
+      "name": "active",
+      "type": "boolean"
+    },
+    {
+      "name": "avatar",
+      "type": "boolean"
+    },
+    {
+      "name": "title",
+      "type": "boolean"
+    },
+    {
+      "name": "paragraph",
+      "type": "boolean | { rows?: number | undefined; }"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Spin": [
+    {
+      "name": "spinning",
+      "type": "boolean"
+    },
+    {
+      "name": "size",
+      "type": "\"sm\" | \"md\" | \"lg\""
+    },
+    {
+      "name": "tip",
+      "type": "string"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    },
+    {
+      "name": "#tip",
+      "type": "{}"
+    }
+  ],
+  "ConfigProvider": [
+    {
+      "name": "colorScheme",
+      "type": "ColorScheme"
+    },
+    {
+      "name": "prefixCls",
+      "type": "string"
+    },
+    {
+      "name": "direction",
+      "type": "\"ltr\" | \"rtl\""
+    },
+    {
+      "name": "size",
+      "type": "ConfigSize"
+    },
+    {
+      "name": "locale",
+      "type": "LocaleInput"
+    },
+    {
+      "name": "locales",
+      "type": "Readonly<Record<string, Locale>>"
+    },
+    {
+      "name": "messages",
+      "type": "Partial<LocaleMessages>"
+    },
+    {
+      "name": "theme",
+      "type": "ThemeTokens"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "App": [
+    {
+      "name": "component",
+      "type": "false | \"div\""
+    },
+    {
+      "name": "message",
+      "type": "Pick<MessageOptions, \"duration\">"
+    },
+    {
+      "name": "notification",
+      "type": "Pick<NotificationOptions, \"duration\" | \"placement\">"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Icon": [
+    {
+      "name": "name",
+      "type": "IconName"
+    },
+    {
+      "name": "size",
+      "type": "number"
+    },
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Typography": [
+    {
+      "name": "as",
+      "type": "\"div\" | \"article\" | \"section\""
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Layout": [
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Flex": [
+    {
+      "name": "vertical",
+      "type": "boolean"
+    },
+    {
+      "name": "gap",
+      "type": "string | number"
+    },
+    {
+      "name": "align",
+      "type": "AlignItems"
+    },
+    {
+      "name": "justify",
+      "type": "JustifyContent"
+    },
+    {
+      "name": "wrap",
+      "type": "boolean"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Space": [
+    {
+      "name": "size",
+      "type": "string | number"
+    },
+    {
+      "name": "direction",
+      "type": "\"horizontal\" | \"vertical\""
+    },
+    {
+      "name": "wrap",
+      "type": "boolean"
+    },
+    {
+      "name": "separator",
+      "type": "string"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    },
+    {
+      "name": "#separator",
+      "type": "{}"
+    }
+  ],
+  "Grid": [
+    {
+      "name": "columns",
+      "type": "GridSize"
+    },
+    {
+      "name": "gap",
+      "type": "string | number"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Affix": [
+    {
+      "name": "offsetTop",
+      "type": "number"
+    },
+    {
+      "name": "offsetBottom",
+      "type": "number"
+    },
+    {
+      "name": "target",
+      "type": "(() => Window | HTMLElement | null)"
+    },
+    {
+      "name": "onChange",
+      "type": "((fixed: boolean) => any)"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "FloatButton": [
+    {
+      "name": "description",
+      "type": "string"
+    },
+    {
+      "name": "icon",
+      "type": "string"
+    },
+    {
+      "name": "shape",
+      "type": "FloatButtonShape"
+    },
+    {
+      "name": "type",
+      "type": "FloatButtonType"
+    },
+    {
+      "name": "htmlType",
+      "type": "\"button\" | \"submit\" | \"reset\""
+    },
+    {
+      "name": "tooltip",
+      "type": "string"
+    },
+    {
+      "name": "href",
+      "type": "string"
+    },
+    {
+      "name": "target",
+      "type": "string"
+    },
+    {
+      "name": "badge",
+      "type": "{ count?: number | undefined; dot?: boolean | undefined; overflowCount?: number | undefined; }"
+    },
+    {
+      "name": "inline",
+      "type": "boolean"
+    },
+    {
+      "name": "#icon",
+      "type": "{}"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    },
+    {
+      "name": "#description",
+      "type": "{}"
+    }
+  ],
+  "FloatButtonGroup": [
+    {
+      "name": "shape",
+      "type": "FloatButtonShape"
+    },
+    {
+      "name": "type",
+      "type": "FloatButtonType"
+    },
+    {
+      "name": "trigger",
+      "type": "\"click\" | \"hover\""
+    },
+    {
+      "name": "open",
+      "type": "boolean"
+    },
+    {
+      "name": "icon",
+      "type": "string"
+    },
+    {
+      "name": "closeIcon",
+      "type": "string"
+    },
+    {
+      "name": "description",
+      "type": "string"
+    },
+    {
+      "name": "tooltip",
+      "type": "string"
+    },
+    {
+      "name": "placement",
+      "type": "\"left\" | \"right\" | \"top\" | \"bottom\""
+    },
+    {
+      "name": "inline",
+      "type": "boolean"
+    },
+    {
+      "name": "onUpdate:open",
+      "type": "((value: boolean) => any)"
+    },
+    {
+      "name": "#icon",
+      "type": "{}"
+    },
+    {
+      "name": "#closeIcon",
+      "type": "{}"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    },
+    {
+      "name": "#description",
+      "type": "{}"
+    }
+  ],
+  "BackTop": [
+    {
+      "name": "visibilityHeight",
+      "type": "number"
+    },
+    {
+      "name": "target",
+      "type": "(() => Window | HTMLElement | null)"
+    },
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "icon",
+      "type": "string"
+    },
+    {
+      "name": "tooltip",
+      "type": "string"
+    },
+    {
+      "name": "inline",
+      "type": "boolean"
+    },
+    {
+      "name": "shape",
+      "type": "FloatButtonShape"
+    },
+    {
+      "name": "type",
+      "type": "FloatButtonType"
+    },
+    {
+      "name": "htmlType",
+      "type": "\"button\" | \"submit\" | \"reset\""
+    },
+    {
+      "name": "badge",
+      "type": "{ count?: number | undefined; dot?: boolean | undefined; overflowCount?: number | undefined; }"
+    },
+    {
+      "name": "description",
+      "type": "string"
+    },
+    {
+      "name": "onClick",
+      "type": "(() => any)"
+    },
+    {
+      "name": "#description",
+      "type": "{}"
+    },
+    {
+      "name": "#icon",
+      "type": "{}"
+    }
+  ],
+  "ButtonLoading": [
+    {
+      "name": "variant",
+      "type": "\"primary\" | \"secondary\" | \"tertiary\" | \"danger\" | \"ghost\""
+    },
+    {
+      "name": "size",
+      "type": "\"sm\" | \"md\" | \"lg\""
+    },
+    {
+      "name": "type",
+      "type": "\"button\" | \"submit\" | \"reset\""
+    },
+    {
+      "name": "loading",
+      "type": "boolean"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "fullWidth",
+      "type": "boolean"
+    },
+    {
+      "name": "#icon",
+      "type": "{}"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Input": [
+    {
+      "name": "modelValue",
+      "type": "string | number"
+    },
+    {
+      "name": "defaultValue",
+      "type": "string | number"
+    },
+    {
+      "name": "size",
+      "type": "FieldSize"
+    },
+    {
+      "name": "prefix",
+      "type": "string"
+    },
+    {
+      "name": "suffix",
+      "type": "string"
+    },
+    {
+      "name": "clearable",
+      "type": "boolean"
+    },
+    {
+      "name": "showCount",
+      "type": "boolean"
+    },
+    {
+      "name": "variant",
+      "type": "\"outlined\" | \"filled\" | \"borderless\" | \"underlined\""
+    },
+    {
+      "name": "maxLength",
+      "type": "string | number"
+    },
+    {
+      "name": "maxlength",
+      "type": "string | number"
+    },
+    {
+      "name": "id",
+      "type": "string"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "hint",
+      "type": "string"
+    },
+    {
+      "name": "error",
+      "type": "string"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: string, event?: Event | undefined) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: string) => any)"
+    },
+    {
+      "name": "#prefix",
+      "type": "{}"
+    },
+    {
+      "name": "#suffix",
+      "type": "{}"
+    }
+  ],
+  "Textarea": [
+    {
+      "name": "id",
+      "type": "string"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "hint",
+      "type": "string"
+    },
+    {
+      "name": "error",
+      "type": "string"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "modelValue",
+      "type": "string"
+    },
+    {
+      "name": "defaultValue",
+      "type": "string"
+    },
+    {
+      "name": "showCount",
+      "type": "boolean"
+    },
+    {
+      "name": "autoSize",
+      "type": "boolean | { minRows?: number | undefined; maxRows?: number | undefined; }"
+    },
+    {
+      "name": "rows",
+      "type": "number"
+    },
+    {
+      "name": "maxLength",
+      "type": "string | number"
+    },
+    {
+      "name": "maxlength",
+      "type": "string | number"
+    },
+    {
+      "name": "placeholder",
+      "type": "string"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: string, event: Event) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: string) => any)"
+    }
+  ],
+  "InputSearch": [
+    {
+      "name": "modelValue",
+      "type": "string | number"
+    },
+    {
+      "name": "defaultValue",
+      "type": "string | number"
+    },
+    {
+      "name": "size",
+      "type": "FieldSize"
+    },
+    {
+      "name": "prefix",
+      "type": "string"
+    },
+    {
+      "name": "suffix",
+      "type": "string"
+    },
+    {
+      "name": "clearable",
+      "type": "boolean"
+    },
+    {
+      "name": "showCount",
+      "type": "boolean"
+    },
+    {
+      "name": "variant",
+      "type": "\"outlined\" | \"filled\" | \"borderless\" | \"underlined\""
+    },
+    {
+      "name": "maxLength",
+      "type": "string | number"
+    },
+    {
+      "name": "maxlength",
+      "type": "string | number"
+    },
+    {
+      "name": "id",
+      "type": "string"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "hint",
+      "type": "string"
+    },
+    {
+      "name": "error",
+      "type": "string"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "buttonLabel",
+      "type": "string"
+    },
+    {
+      "name": "loading",
+      "type": "boolean"
+    },
+    {
+      "name": "onSearch",
+      "type": "((query: string) => any)"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: string, event?: Event | undefined) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: string) => any)"
+    },
+    {
+      "name": "#prefix",
+      "type": "{}"
+    },
+    {
+      "name": "#suffix",
+      "type": "{}"
+    }
+  ],
+  "InputPassword": [
+    {
+      "name": "modelValue",
+      "type": "string | number"
+    },
+    {
+      "name": "defaultValue",
+      "type": "string | number"
+    },
+    {
+      "name": "size",
+      "type": "FieldSize"
+    },
+    {
+      "name": "prefix",
+      "type": "string"
+    },
+    {
+      "name": "suffix",
+      "type": "string"
+    },
+    {
+      "name": "clearable",
+      "type": "boolean"
+    },
+    {
+      "name": "showCount",
+      "type": "boolean"
+    },
+    {
+      "name": "variant",
+      "type": "\"outlined\" | \"filled\" | \"borderless\" | \"underlined\""
+    },
+    {
+      "name": "maxLength",
+      "type": "string | number"
+    },
+    {
+      "name": "maxlength",
+      "type": "string | number"
+    },
+    {
+      "name": "id",
+      "type": "string"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "hint",
+      "type": "string"
+    },
+    {
+      "name": "error",
+      "type": "string"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "visible",
+      "type": "boolean"
+    },
+    {
+      "name": "defaultVisible",
+      "type": "boolean"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: string, event?: Event | undefined) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: string) => any)"
+    },
+    {
+      "name": "onVisibleChange",
+      "type": "((value: boolean) => any)"
+    },
+    {
+      "name": "onUpdate:visible",
+      "type": "((value: boolean) => any)"
+    },
+    {
+      "name": "#prefix",
+      "type": "{}"
+    },
+    {
+      "name": "#suffix",
+      "type": "{}"
+    }
+  ],
+  "InputNumber": [
+    {
+      "name": "id",
+      "type": "string"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "hint",
+      "type": "string"
+    },
+    {
+      "name": "error",
+      "type": "string"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "modelValue",
+      "type": "number | null"
+    },
+    {
+      "name": "defaultValue",
+      "type": "number | null"
+    },
+    {
+      "name": "min",
+      "type": "number"
+    },
+    {
+      "name": "max",
+      "type": "number"
+    },
+    {
+      "name": "step",
+      "type": "number"
+    },
+    {
+      "name": "precision",
+      "type": "number"
+    },
+    {
+      "name": "size",
+      "type": "FieldSize"
+    },
+    {
+      "name": "status",
+      "type": "\"warning\" | \"error\""
+    },
+    {
+      "name": "prefix",
+      "type": "string"
+    },
+    {
+      "name": "suffix",
+      "type": "string"
+    },
+    {
+      "name": "controls",
+      "type": "boolean | \"inline\" | \"stacked\""
+    },
+    {
+      "name": "keyboard",
+      "type": "boolean"
+    },
+    {
+      "name": "formatter",
+      "type": "((v: number) => string)"
+    },
+    {
+      "name": "parser",
+      "type": "((s: string) => number | null)"
+    },
+    {
+      "name": "readonly",
+      "type": "boolean"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: number | null) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: number | null) => any)"
+    },
+    {
+      "name": "#prefix",
+      "type": "{}"
+    },
+    {
+      "name": "#suffix",
+      "type": "{}"
+    }
+  ],
+  "InputOTP": [
+    {
+      "name": "modelValue",
+      "type": "string"
+    },
+    {
+      "name": "defaultValue",
+      "type": "string"
+    },
+    {
+      "name": "length",
+      "type": "number"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "autoFocus",
+      "type": "boolean"
+    },
+    {
+      "name": "ariaLabel",
+      "type": "string"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: string) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: string) => any)"
+    },
+    {
+      "name": "onComplete",
+      "type": "((value: string) => any)"
+    }
+  ],
+  "Checkbox": [
+    {
+      "name": "modelValue",
+      "type": "boolean"
+    },
+    {
+      "name": "checked",
+      "type": "boolean"
+    },
+    {
+      "name": "defaultChecked",
+      "type": "boolean"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "indeterminate",
+      "type": "boolean"
+    },
+    {
+      "name": "onChange",
+      "type": "((checked: boolean, event: Event) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((checked: boolean) => any)"
+    },
+    {
+      "name": "onUpdate:checked",
+      "type": "((checked: boolean) => any)"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Radio": [
+    {
+      "name": "modelValue",
+      "type": "boolean"
+    },
+    {
+      "name": "checked",
+      "type": "boolean"
+    },
+    {
+      "name": "defaultChecked",
+      "type": "boolean"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "onChange",
+      "type": "((checked: boolean, event: Event) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((checked: boolean) => any)"
+    },
+    {
+      "name": "onUpdate:checked",
+      "type": "((checked: boolean) => any)"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "CheckboxGroup": [
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "options",
+      "type": "ChoiceOption[]"
+    },
+    {
+      "name": "modelValue",
+      "type": "string[]"
+    },
+    {
+      "name": "defaultValue",
+      "type": "string[]"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: string[]) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: string[]) => any)"
+    },
+    {
+      "name": "#option",
+      "type": "{ option: ChoiceOption; }"
+    }
+  ],
+  "RadioGroup": [
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "options",
+      "type": "ChoiceOption[]"
+    },
+    {
+      "name": "modelValue",
+      "type": "string"
+    },
+    {
+      "name": "defaultValue",
+      "type": "string"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: string) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: string) => any)"
+    },
+    {
+      "name": "#option",
+      "type": "{ option: ChoiceOption; }"
+    }
+  ],
+  "Switch": [
+    {
+      "name": "modelValue",
+      "type": "boolean"
+    },
+    {
+      "name": "checked",
+      "type": "boolean"
+    },
+    {
+      "name": "defaultChecked",
+      "type": "boolean"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "loading",
+      "type": "boolean"
+    },
+    {
+      "name": "checkedChildren",
+      "type": "string"
+    },
+    {
+      "name": "unCheckedChildren",
+      "type": "string"
+    },
+    {
+      "name": "onChange",
+      "type": "((checked: boolean, event: Event) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((checked: boolean) => any)"
+    },
+    {
+      "name": "onUpdate:checked",
+      "type": "((checked: boolean) => any)"
+    },
+    {
+      "name": "#checkedChildren",
+      "type": "{}"
+    },
+    {
+      "name": "#unCheckedChildren",
+      "type": "{}"
+    }
+  ],
+  "Select": [
+    {
+      "name": "size",
+      "type": "FieldSize"
+    },
+    {
+      "name": "status",
+      "type": "\"warning\" | \"error\""
+    },
+    {
+      "name": "open",
+      "type": "boolean"
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean"
+    },
+    {
+      "name": "placement",
+      "type": "PopupPlacement"
+    },
+    {
+      "name": "popupClassName",
+      "type": "string"
+    },
+    {
+      "name": "popupStyle",
+      "type": "CSSProperties"
+    },
+    {
+      "name": "placeholder",
+      "type": "string"
+    },
+    {
+      "name": "allowClear",
+      "type": "boolean"
+    },
+    {
+      "name": "id",
+      "type": "string"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "hint",
+      "type": "string"
+    },
+    {
+      "name": "error",
+      "type": "string"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "options",
+      "type": "(SelectOption | SelectOptionGroup)[]"
+    },
+    {
+      "name": "modelValue",
+      "type": "SelectValue"
+    },
+    {
+      "name": "defaultValue",
+      "type": "SelectValue"
+    },
+    {
+      "name": "searchable",
+      "type": "boolean"
+    },
+    {
+      "name": "multiple",
+      "type": "boolean"
+    },
+    {
+      "name": "allowCreate",
+      "type": "boolean"
+    },
+    {
+      "name": "maxCount",
+      "type": "number"
+    },
+    {
+      "name": "maxTagCount",
+      "type": "number"
+    },
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "prefix",
+      "type": "string"
+    },
+    {
+      "name": "filterOption",
+      "type": "boolean | ((query: string, option: SelectOption) => boolean)"
+    },
+    {
+      "name": "notFoundContent",
+      "type": "string"
+    },
+    {
+      "name": "popupMatchSelectWidth",
+      "type": "boolean"
+    },
+    {
+      "name": "onSearch",
+      "type": "((query: string) => any)"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: SelectValue, option: SelectOption | SelectOption[] | undefined) => any)"
+    },
+    {
+      "name": "onUpdate:open",
+      "type": "((open: boolean) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: SelectValue) => any)"
+    },
+    {
+      "name": "#empty",
+      "type": "{}"
+    },
+    {
+      "name": "#option",
+      "type": "{ option: SelectOption; active: boolean; selected: boolean; query: string; }"
+    },
+    {
+      "name": "#prefix",
+      "type": "{}"
+    },
+    {
+      "name": "#label",
+      "type": "{ option: SelectOption; }"
+    },
+    {
+      "name": "#popup-before",
+      "type": "{}"
+    },
+    {
+      "name": "#popup",
+      "type": "{ menu: __VLS_WithSlots<DefineComponent<__VLS_Props, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, { select: (option: SelectOption) => any; hover: (index: number) => any; }, string, PublicProps, Readonly<__VLS_Props> & Readonly<{ onSelect?: ((option: SelectOption) => any) | undefined; onHover?: ((index: number) => any) | undefined; }>, {}, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>, { empty?: ((props: {}) => any) | undefined; } & { option?: ((props: { option: SelectOption; active: boolean; selected: boolean; query: string; }) => any) | undefined; }>; menuProps: { rows: ({ group: string; } | { option: SelectOption; index: number; })[]; active: number; listId: string; query: string; selected: string[]; unavailable: (o: SelectOption) => boolean; multiple: boolean; labelledBy: string | undefined; label: string | undefined; empty: string; onHover: (i: number) => void; onSelect: (o: SelectOption) => void; }; }"
+    },
+    {
+      "name": "#popup-after",
+      "type": "{}"
+    }
+  ],
+  "AutoComplete": [
+    {
+      "name": "size",
+      "type": "FieldSize"
+    },
+    {
+      "name": "status",
+      "type": "\"warning\" | \"error\""
+    },
+    {
+      "name": "open",
+      "type": "boolean"
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean"
+    },
+    {
+      "name": "placement",
+      "type": "PopupPlacement"
+    },
+    {
+      "name": "popupClassName",
+      "type": "string"
+    },
+    {
+      "name": "popupStyle",
+      "type": "CSSProperties"
+    },
+    {
+      "name": "placeholder",
+      "type": "string"
+    },
+    {
+      "name": "allowClear",
+      "type": "boolean"
+    },
+    {
+      "name": "id",
+      "type": "string"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "hint",
+      "type": "string"
+    },
+    {
+      "name": "error",
+      "type": "string"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "modelValue",
+      "type": "string"
+    },
+    {
+      "name": "defaultValue",
+      "type": "string"
+    },
+    {
+      "name": "options",
+      "type": "AutoCompleteOptionInput[]"
+    },
+    {
+      "name": "filterOption",
+      "type": "boolean | ((query: string, option: AutoCompleteOption) => boolean)"
+    },
+    {
+      "name": "highlight",
+      "type": "boolean"
+    },
+    {
+      "name": "prefix",
+      "type": "string"
+    },
+    {
+      "name": "suffix",
+      "type": "string"
+    },
+    {
+      "name": "notFoundContent",
+      "type": "string"
+    },
+    {
+      "name": "popupMatchSelectWidth",
+      "type": "boolean"
+    },
+    {
+      "name": "onSearch",
+      "type": "((query: string) => any)"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: string) => any)"
+    },
+    {
+      "name": "onSelect",
+      "type": "((value: string, option: AutoCompleteOption) => any)"
+    },
+    {
+      "name": "onUpdate:open",
+      "type": "((value: boolean) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: string) => any)"
+    },
+    {
+      "name": "#empty",
+      "type": "{}"
+    },
+    {
+      "name": "#option",
+      "type": "{ option: MentionOption; active: boolean; query: string; }"
+    },
+    {
+      "name": "#prefix",
+      "type": "{}"
+    },
+    {
+      "name": "#suffix",
+      "type": "{}"
+    },
+    {
+      "name": "#popup-before",
+      "type": "{}"
+    },
+    {
+      "name": "#popup",
+      "type": "{ menu: __VLS_WithSlots<DefineComponent<__VLS_Props, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, { select: (option: MentionOption) => any; hover: (index: number) => any; }, string, PublicProps, Readonly<__VLS_Props> & Readonly<{ onSelect?: ((option: MentionOption) => any) | undefined; onHover?: ((index: number) => any) | undefined; }>, {}, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>, { empty?: ((props: {}) => any) | undefined; } & { option?: ((props: { option: MentionOption; active: boolean; query: string; }) => any) | undefined; }>; menuProps: { id: string; kind: \"autocomplete\"; label: string; items: AutoCompleteOption[]; active: number; modelValue: string; query: string; highlight: boolean; empty: string | undefined; onHover: (i: number) => void; onSelect: (o: AutoCompleteOption) => void; }; }"
+    },
+    {
+      "name": "#popup-after",
+      "type": "{}"
+    }
+  ],
+  "Cascader": [
+    {
+      "name": "size",
+      "type": "FieldSize"
+    },
+    {
+      "name": "status",
+      "type": "\"warning\" | \"error\""
+    },
+    {
+      "name": "open",
+      "type": "boolean"
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean"
+    },
+    {
+      "name": "placement",
+      "type": "PopupPlacement"
+    },
+    {
+      "name": "popupClassName",
+      "type": "string"
+    },
+    {
+      "name": "popupStyle",
+      "type": "CSSProperties"
+    },
+    {
+      "name": "placeholder",
+      "type": "string"
+    },
+    {
+      "name": "allowClear",
+      "type": "boolean"
+    },
+    {
+      "name": "id",
+      "type": "string"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "hint",
+      "type": "string"
+    },
+    {
+      "name": "error",
+      "type": "string"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "options",
+      "type": "CascaderOption[]"
+    },
+    {
+      "name": "multiple",
+      "type": "boolean"
+    },
+    {
+      "name": "modelValue",
+      "type": "Value"
+    },
+    {
+      "name": "defaultValue",
+      "type": "Value"
+    },
+    {
+      "name": "expandTrigger",
+      "type": "\"click\" | \"hover\""
+    },
+    {
+      "name": "changeOnSelect",
+      "type": "boolean"
+    },
+    {
+      "name": "showSearch",
+      "type": "boolean"
+    },
+    {
+      "name": "notFoundContent",
+      "type": "string"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: Value, options: CascaderOption[] | CascaderOption[][]) => any)"
+    },
+    {
+      "name": "onUpdate:open",
+      "type": "((value: boolean) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: Value) => any)"
+    },
+    {
+      "name": "#display",
+      "type": "{ labels: string[]; selectedOptions: CascaderOption[]; }"
+    },
+    {
+      "name": "#empty",
+      "type": "{}"
+    }
+  ],
+  "TreeSelect": [
+    {
+      "name": "size",
+      "type": "FieldSize"
+    },
+    {
+      "name": "status",
+      "type": "\"warning\" | \"error\""
+    },
+    {
+      "name": "open",
+      "type": "boolean"
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean"
+    },
+    {
+      "name": "placement",
+      "type": "PopupPlacement"
+    },
+    {
+      "name": "popupClassName",
+      "type": "string"
+    },
+    {
+      "name": "popupStyle",
+      "type": "CSSProperties"
+    },
+    {
+      "name": "placeholder",
+      "type": "string"
+    },
+    {
+      "name": "allowClear",
+      "type": "boolean"
+    },
+    {
+      "name": "id",
+      "type": "string"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "hint",
+      "type": "string"
+    },
+    {
+      "name": "error",
+      "type": "string"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "treeData",
+      "type": "TreeSelectNode[]"
+    },
+    {
+      "name": "modelValue",
+      "type": "TreeSelectValue"
+    },
+    {
+      "name": "defaultValue",
+      "type": "TreeSelectValue"
+    },
+    {
+      "name": "multiple",
+      "type": "boolean"
+    },
+    {
+      "name": "treeCheckable",
+      "type": "boolean"
+    },
+    {
+      "name": "showSearch",
+      "type": "boolean"
+    },
+    {
+      "name": "treeDefaultExpandAll",
+      "type": "boolean"
+    },
+    {
+      "name": "treeDefaultExpandedKeys",
+      "type": "string[]"
+    },
+    {
+      "name": "virtual",
+      "type": "boolean | { height: number; itemHeight?: number | undefined; }"
+    },
+    {
+      "name": "notFoundContent",
+      "type": "string"
+    },
+    {
+      "name": "maxTagCount",
+      "type": "number"
+    },
+    {
+      "name": "popupMatchSelectWidth",
+      "type": "boolean"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: TreeSelectValue, nodes: TreeSelectNode | TreeSelectNode[] | undefined) => any)"
+    },
+    {
+      "name": "onUpdate:open",
+      "type": "((value: boolean) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: TreeSelectValue) => any)"
+    },
+    {
+      "name": "#empty",
+      "type": "{}"
+    }
+  ],
+  "ColorPicker": [
+    {
+      "name": "size",
+      "type": "FieldSize"
+    },
+    {
+      "name": "status",
+      "type": "\"warning\" | \"error\""
+    },
+    {
+      "name": "open",
+      "type": "boolean"
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean"
+    },
+    {
+      "name": "placement",
+      "type": "PopupPlacement"
+    },
+    {
+      "name": "popupClassName",
+      "type": "string"
+    },
+    {
+      "name": "popupStyle",
+      "type": "CSSProperties"
+    },
+    {
+      "name": "placeholder",
+      "type": "string"
+    },
+    {
+      "name": "allowClear",
+      "type": "boolean"
+    },
+    {
+      "name": "id",
+      "type": "string"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "hint",
+      "type": "string"
+    },
+    {
+      "name": "error",
+      "type": "string"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "modelValue",
+      "type": "string"
+    },
+    {
+      "name": "defaultValue",
+      "type": "string"
+    },
+    {
+      "name": "format",
+      "type": "ColorFormat"
+    },
+    {
+      "name": "showAlpha",
+      "type": "boolean"
+    },
+    {
+      "name": "showText",
+      "type": "boolean"
+    },
+    {
+      "name": "presets",
+      "type": "Presets"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: string, color: ColorValue) => any)"
+    },
+    {
+      "name": "onUpdate:open",
+      "type": "((open: boolean) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: string) => any)"
+    },
+    {
+      "name": "onChangeComplete",
+      "type": "((value: string, color: ColorValue) => any)"
+    }
+  ],
+  "DatePicker": [
+    {
+      "name": "id",
+      "type": "string"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "hint",
+      "type": "string"
+    },
+    {
+      "name": "error",
+      "type": "string"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "picker",
+      "type": "\"date\" | \"month\" | \"week\" | \"datetime-local\""
+    },
+    {
+      "name": "modelValue",
+      "type": "string"
+    },
+    {
+      "name": "defaultValue",
+      "type": "string"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: string) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: string) => any)"
+    },
+    {
+      "name": "#label",
+      "type": "{}"
+    }
+  ],
+  "DateRangePicker": [
+    {
+      "name": "modelValue",
+      "type": "Range"
+    },
+    {
+      "name": "defaultValue",
+      "type": "Range"
+    },
+    {
+      "name": "labels",
+      "type": "[string, string]"
+    },
+    {
+      "name": "min",
+      "type": "string"
+    },
+    {
+      "name": "max",
+      "type": "string"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "picker",
+      "type": "\"date\" | \"month\" | \"week\" | \"datetime-local\""
+    },
+    {
+      "name": "onChange",
+      "type": "((value: Range) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: Range) => any)"
+    }
+  ],
+  "MultipleDatePicker": [
+    {
+      "name": "modelValue",
+      "type": "string[]"
+    },
+    {
+      "name": "defaultValue",
+      "type": "string[]"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "disabledDate",
+      "type": "((date: Date) => boolean)"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: string[]) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: string[]) => any)"
+    },
+    {
+      "name": "#cell",
+      "type": "{ date: Date; info: CalendarCellInfo; }"
+    }
+  ],
+  "TimePicker": [
+    {
+      "name": "size",
+      "type": "FieldSize"
+    },
+    {
+      "name": "status",
+      "type": "\"warning\" | \"error\""
+    },
+    {
+      "name": "open",
+      "type": "boolean"
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean"
+    },
+    {
+      "name": "placement",
+      "type": "PopupPlacement"
+    },
+    {
+      "name": "popupClassName",
+      "type": "string"
+    },
+    {
+      "name": "popupStyle",
+      "type": "CSSProperties"
+    },
+    {
+      "name": "placeholder",
+      "type": "string"
+    },
+    {
+      "name": "allowClear",
+      "type": "boolean"
+    },
+    {
+      "name": "id",
+      "type": "string"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "hint",
+      "type": "string"
+    },
+    {
+      "name": "error",
+      "type": "string"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "modelValue",
+      "type": "string | null"
+    },
+    {
+      "name": "defaultValue",
+      "type": "string | null"
+    },
+    {
+      "name": "format",
+      "type": "TimeFormat"
+    },
+    {
+      "name": "hourStep",
+      "type": "number"
+    },
+    {
+      "name": "minuteStep",
+      "type": "number"
+    },
+    {
+      "name": "secondStep",
+      "type": "number"
+    },
+    {
+      "name": "disabledHours",
+      "type": "(() => number[])"
+    },
+    {
+      "name": "disabledMinutes",
+      "type": "((h: number) => number[])"
+    },
+    {
+      "name": "disabledSeconds",
+      "type": "((h: number, m: number) => number[])"
+    },
+    {
+      "name": "minTime",
+      "type": "string"
+    },
+    {
+      "name": "maxTime",
+      "type": "string"
+    },
+    {
+      "name": "showNow",
+      "type": "boolean"
+    },
+    {
+      "name": "needConfirm",
+      "type": "boolean"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: string | null, parts: TimeParts | null) => any)"
+    },
+    {
+      "name": "onUpdate:open",
+      "type": "((open: boolean) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: string | null) => any)"
+    }
+  ],
+  "TimeRangePicker": [
+    {
+      "name": "modelValue",
+      "type": "TimeRange"
+    },
+    {
+      "name": "defaultValue",
+      "type": "TimeRange"
+    },
+    {
+      "name": "labels",
+      "type": "[string, string]"
+    },
+    {
+      "name": "minTime",
+      "type": "string"
+    },
+    {
+      "name": "maxTime",
+      "type": "string"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "format",
+      "type": "TimeFormat"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: TimeRange) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: TimeRange) => any)"
+    }
+  ],
+  "GradientPicker": [
+    {
+      "name": "modelValue",
+      "type": "GradientColor"
+    },
+    {
+      "name": "defaultValue",
+      "type": "GradientColor"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: GradientColor) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: GradientColor) => any)"
+    }
+  ],
+  "Mentions": [
+    {
+      "name": "size",
+      "type": "FieldSize"
+    },
+    {
+      "name": "status",
+      "type": "\"warning\" | \"error\""
+    },
+    {
+      "name": "open",
+      "type": "boolean"
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean"
+    },
+    {
+      "name": "placement",
+      "type": "PopupPlacement"
+    },
+    {
+      "name": "popupClassName",
+      "type": "string"
+    },
+    {
+      "name": "popupStyle",
+      "type": "CSSProperties"
+    },
+    {
+      "name": "placeholder",
+      "type": "string"
+    },
+    {
+      "name": "allowClear",
+      "type": "boolean"
+    },
+    {
+      "name": "id",
+      "type": "string"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "hint",
+      "type": "string"
+    },
+    {
+      "name": "error",
+      "type": "string"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "options",
+      "type": "MentionOptionInput[]"
+    },
+    {
+      "name": "modelValue",
+      "type": "string"
+    },
+    {
+      "name": "defaultValue",
+      "type": "string"
+    },
+    {
+      "name": "prefix",
+      "type": "string | string[]"
+    },
+    {
+      "name": "split",
+      "type": "string"
+    },
+    {
+      "name": "filterOption",
+      "type": "boolean | ((q: string, o: MentionOption) => boolean)"
+    },
+    {
+      "name": "notFoundContent",
+      "type": "string"
+    },
+    {
+      "name": "autoSize",
+      "type": "boolean | { minRows?: number | undefined; maxRows?: number | undefined; }"
+    },
+    {
+      "name": "rows",
+      "type": "number"
+    },
+    {
+      "name": "onSearch",
+      "type": "((query: string, prefix: string) => any)"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: string) => any)"
+    },
+    {
+      "name": "onSelect",
+      "type": "((option: MentionOption, prefix: string) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: string) => any)"
+    },
+    {
+      "name": "#option",
+      "type": "{ option: MentionOption; active: boolean; query: string; }"
+    },
+    {
+      "name": "#empty",
+      "type": "{}"
+    }
+  ],
+  "Rate": [
+    {
+      "name": "modelValue",
+      "type": "number"
+    },
+    {
+      "name": "defaultValue",
+      "type": "number"
+    },
+    {
+      "name": "count",
+      "type": "number"
+    },
+    {
+      "name": "allowHalf",
+      "type": "boolean"
+    },
+    {
+      "name": "allowClear",
+      "type": "boolean"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "size",
+      "type": "FieldSize"
+    },
+    {
+      "name": "character",
+      "type": "string"
+    },
+    {
+      "name": "tooltips",
+      "type": "string[]"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: number) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: number) => any)"
+    },
+    {
+      "name": "onHoverChange",
+      "type": "((value: number | null) => any)"
+    },
+    {
+      "name": "#character",
+      "type": "{ index: number; }"
+    }
+  ],
+  "Segmented": [
+    {
+      "name": "options",
+      "type": "(string | SegmentedOption<string>)[]"
+    },
+    {
+      "name": "modelValue",
+      "type": "string"
+    },
+    {
+      "name": "defaultValue",
+      "type": "string"
+    },
+    {
+      "name": "size",
+      "type": "FieldSize"
+    },
+    {
+      "name": "block",
+      "type": "boolean"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "vertical",
+      "type": "boolean"
+    },
+    {
+      "name": "shape",
+      "type": "\"default\" | \"round\""
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: string) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: string) => any)"
+    },
+    {
+      "name": "#icon",
+      "type": "{ option: SegmentedOption<string>; }"
+    },
+    {
+      "name": "#option",
+      "type": "{ option: SegmentedOption<string>; }"
+    }
+  ],
+  "Slider": [
+    {
+      "name": "modelValue",
+      "type": "SliderValue"
+    },
+    {
+      "name": "defaultValue",
+      "type": "SliderValue"
+    },
+    {
+      "name": "min",
+      "type": "number"
+    },
+    {
+      "name": "max",
+      "type": "number"
+    },
+    {
+      "name": "step",
+      "type": "number | null"
+    },
+    {
+      "name": "range",
+      "type": "boolean"
+    },
+    {
+      "name": "marks",
+      "type": "SliderMarks"
+    },
+    {
+      "name": "tooltip",
+      "type": "\"auto\" | \"always\" | \"none\""
+    },
+    {
+      "name": "tooltipFormatter",
+      "type": "((v: number) => string | number)"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "vertical",
+      "type": "boolean"
+    },
+    {
+      "name": "size",
+      "type": "FieldSize"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "showValue",
+      "type": "boolean"
+    },
+    {
+      "name": "included",
+      "type": "boolean"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: SliderValue) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: SliderValue) => any)"
+    },
+    {
+      "name": "onChangeComplete",
+      "type": "((value: SliderValue) => any)"
+    },
+    {
+      "name": "#tooltip",
+      "type": "{ value: number; }"
+    },
+    {
+      "name": "#mark",
+      "type": "{ value: number; mark: { label: string | number; style?: CSSProperties | undefined; } | { label: string | number | undefined; style: undefined; }; }"
+    }
+  ],
+  "Transfer": [
+    {
+      "name": "dataSource",
+      "type": "TransferItem[]"
+    },
+    {
+      "name": "targetKeys",
+      "type": "string[]"
+    },
+    {
+      "name": "modelValue",
+      "type": "string[]"
+    },
+    {
+      "name": "defaultTargetKeys",
+      "type": "string[]"
+    },
+    {
+      "name": "selectedKeys",
+      "type": "string[]"
+    },
+    {
+      "name": "titles",
+      "type": "[string, string]"
+    },
+    {
+      "name": "operations",
+      "type": "[string, string]"
+    },
+    {
+      "name": "showSearch",
+      "type": "boolean"
+    },
+    {
+      "name": "searchPlaceholder",
+      "type": "string"
+    },
+    {
+      "name": "filterOption",
+      "type": "((query: string, item: TransferItem) => boolean)"
+    },
+    {
+      "name": "showSelectAll",
+      "type": "boolean"
+    },
+    {
+      "name": "oneWay",
+      "type": "boolean"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "listStyle",
+      "type": "CSSProperties"
+    },
+    {
+      "name": "notFoundContent",
+      "type": "string"
+    },
+    {
+      "name": "onChange",
+      "type": "((value: string[], direction: TransferDirection, keys: string[]) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((value: string[]) => any)"
+    },
+    {
+      "name": "onUpdate:targetKeys",
+      "type": "((value: string[]) => any)"
+    },
+    {
+      "name": "onUpdate:selectedKeys",
+      "type": "((value: string[]) => any)"
+    },
+    {
+      "name": "onSelectChange",
+      "type": "((source: string[], target: string[]) => any)"
+    },
+    {
+      "name": "#empty",
+      "type": "{}"
+    },
+    {
+      "name": "#item",
+      "type": "{ item: TransferItem; }"
+    },
+    {
+      "name": "#footer",
+      "type": "{ direction: TransferDirection; total: number; selected: number; }"
+    }
+  ],
+  "Upload": [
+    {
+      "name": "accept",
+      "type": "string"
+    },
+    {
+      "name": "multiple",
+      "type": "boolean"
+    },
+    {
+      "name": "maxCount",
+      "type": "number"
+    },
+    {
+      "name": "directory",
+      "type": "boolean"
+    },
+    {
+      "name": "pastable",
+      "type": "boolean"
+    },
+    {
+      "name": "listType",
+      "type": "\"text\" | \"picture\""
+    },
+    {
+      "name": "customRequest",
+      "type": "((request: UploadRequest) => Promise<void>)"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "onChange",
+      "type": "((files: File[]) => any)"
+    }
+  ],
+  "Pagination": [
+    {
+      "name": "current",
+      "type": "number"
+    },
+    {
+      "name": "pageSize",
+      "type": "number"
+    },
+    {
+      "name": "total",
+      "type": "number"
+    },
+    {
+      "name": "pageSizeOptions",
+      "type": "number[]"
+    },
+    {
+      "name": "showSizeChanger",
+      "type": "boolean"
+    },
+    {
+      "name": "onChange",
+      "type": "((args_0: number, args_1: number) => any)"
+    },
+    {
+      "name": "onUpdate:current",
+      "type": "((args_0: number) => any)"
+    },
+    {
+      "name": "onUpdate:pageSize",
+      "type": "((args_0: number) => any)"
+    }
+  ],
+  "Tree": [
+    {
+      "name": "treeData",
+      "type": "TreeNode[]"
+    },
+    {
+      "name": "onReorder",
+      "type": "((data: TreeNode[], move: TreeMove) => void)"
+    },
+    {
+      "name": "virtual",
+      "type": "boolean | { height: number; itemHeight?: number | undefined; }"
+    },
+    {
+      "name": "checkable",
+      "type": "boolean"
+    },
+    {
+      "name": "checkStrictly",
+      "type": "boolean"
+    },
+    {
+      "name": "selectable",
+      "type": "boolean"
+    },
+    {
+      "name": "multiple",
+      "type": "boolean"
+    },
+    {
+      "name": "expandedKeys",
+      "type": "string[]"
+    },
+    {
+      "name": "defaultExpandedKeys",
+      "type": "string[]"
+    },
+    {
+      "name": "defaultExpandAll",
+      "type": "boolean"
+    },
+    {
+      "name": "selectedKeys",
+      "type": "string[]"
+    },
+    {
+      "name": "defaultSelectedKeys",
+      "type": "string[]"
+    },
+    {
+      "name": "checkedKeys",
+      "type": "string[]"
+    },
+    {
+      "name": "defaultCheckedKeys",
+      "type": "string[]"
+    },
+    {
+      "name": "showLine",
+      "type": "boolean"
+    },
+    {
+      "name": "showIcon",
+      "type": "boolean"
+    },
+    {
+      "name": "icon",
+      "type": "string | ((node: TreeNode, state: { expanded: boolean; leaf: boolean; }) => string)"
+    },
+    {
+      "name": "switcherIcon",
+      "type": "string"
+    },
+    {
+      "name": "filterValue",
+      "type": "string"
+    },
+    {
+      "name": "loadData",
+      "type": "((node: TreeNode) => Promise<void>)"
+    },
+    {
+      "name": "expandAction",
+      "type": "false | \"click\""
+    },
+    {
+      "name": "blockNode",
+      "type": "boolean"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "onCheck",
+      "type": "((args_0: string[], args_1: TreeCheckInfo) => any)"
+    },
+    {
+      "name": "onSelect",
+      "type": "((args_0: string[], args_1: { selected: boolean; node: TreeNode; }) => any)"
+    },
+    {
+      "name": "onUpdate:selectedKeys",
+      "type": "((args_0: string[]) => any)"
+    },
+    {
+      "name": "onUpdate:expandedKeys",
+      "type": "((args_0: string[]) => any)"
+    },
+    {
+      "name": "onUpdate:checkedKeys",
+      "type": "((args_0: string[]) => any)"
+    },
+    {
+      "name": "onExpand",
+      "type": "((args_0: string[], args_1: { expanded: boolean; node: TreeNode; }) => any)"
+    },
+    {
+      "name": "#title",
+      "type": "{ node: TreeNode; }"
+    },
+    {
+      "name": "#icon",
+      "type": "{ node: TreeNode; expanded: boolean; leaf: boolean; }"
+    },
+    {
+      "name": "#switcherIcon",
+      "type": "{ node: TreeNode; expanded: boolean; }"
+    }
+  ],
+  "Menu": [
+    {
+      "name": "items",
+      "type": "MenuItem[]"
+    },
+    {
+      "name": "mode",
+      "type": "MenuMode"
+    },
+    {
+      "name": "selectedKey",
+      "type": "string"
+    },
+    {
+      "name": "defaultSelectedKey",
+      "type": "string"
+    },
+    {
+      "name": "openKeys",
+      "type": "string[]"
+    },
+    {
+      "name": "defaultOpenKeys",
+      "type": "string[]"
+    },
+    {
+      "name": "collapsed",
+      "type": "boolean"
+    },
+    {
+      "name": "theme",
+      "type": "\"light\" | \"dark\""
+    },
+    {
+      "name": "inlineIndent",
+      "type": "number"
+    },
+    {
+      "name": "selectable",
+      "type": "boolean"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "onSelect",
+      "type": "((args_0: string, args_1: MenuItem) => any)"
+    },
+    {
+      "name": "onUpdate:selectedKey",
+      "type": "((args_0: string) => any)"
+    },
+    {
+      "name": "onUpdate:openKeys",
+      "type": "((args_0: string[]) => any)"
+    },
+    {
+      "name": "onOpenChange",
+      "type": "((args_0: string[]) => any)"
+    },
+    {
+      "name": "#label",
+      "type": "{ item: MenuItem; }"
+    },
+    {
+      "name": "#icon",
+      "type": "{ item: MenuItem; }"
+    }
+  ],
+  "Anchor": [
+    {
+      "name": "items",
+      "type": "AnchorItem[]"
+    },
+    {
+      "name": "offsetTop",
+      "type": "number"
+    },
+    {
+      "name": "bounds",
+      "type": "number"
+    },
+    {
+      "name": "targetOffset",
+      "type": "number"
+    },
+    {
+      "name": "direction",
+      "type": "\"horizontal\" | \"vertical\""
+    },
+    {
+      "name": "affix",
+      "type": "boolean"
+    },
+    {
+      "name": "getContainer",
+      "type": "(() => Window | HTMLElement)"
+    },
+    {
+      "name": "replace",
+      "type": "boolean"
+    },
+    {
+      "name": "onChange",
+      "type": "((args_0: string) => any)"
+    },
+    {
+      "name": "onClick",
+      "type": "((args_0: MouseEvent, args_1: AnchorItem) => any)"
+    },
+    {
+      "name": "#title",
+      "type": "{ item: AnchorItem; }"
+    }
+  ],
+  "Breadcrumb": [
+    {
+      "name": "items",
+      "type": "BreadcrumbItem[]"
+    },
+    {
+      "name": "separator",
+      "type": "string"
+    },
+    {
+      "name": "#title",
+      "type": "{ item: BreadcrumbItem; }"
+    },
+    {
+      "name": "#separator",
+      "type": "{}"
+    }
+  ],
+  "Dropdown": [
+    {
+      "name": "items",
+      "type": "DropdownItem[]"
+    },
+    {
+      "name": "showArrow",
+      "type": "boolean"
+    },
+    {
+      "name": "matchTriggerWidth",
+      "type": "boolean"
+    },
+    {
+      "name": "menuClassName",
+      "type": "string"
+    },
+    {
+      "name": "trigger",
+      "type": "OverlayTrigger | OverlayTrigger[]"
+    },
+    {
+      "name": "placement",
+      "type": "PopupPlacement"
+    },
+    {
+      "name": "open",
+      "type": "boolean"
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean"
+    },
+    {
+      "name": "mouseEnterDelay",
+      "type": "number"
+    },
+    {
+      "name": "mouseLeaveDelay",
+      "type": "number"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "overlayClassName",
+      "type": "string"
+    },
+    {
+      "name": "overlayStyle",
+      "type": "CSSProperties"
+    },
+    {
+      "name": "onSelect",
+      "type": "((key: string, item: DropdownItem) => any)"
+    },
+    {
+      "name": "onUpdate:open",
+      "type": "((value: boolean) => any)"
+    },
+    {
+      "name": "#default",
+      "type": "{ open: boolean; triggerProps: { 'aria-expanded': boolean; 'aria-controls': string | undefined; 'aria-haspopup': \"dialog\" | \"menu\"; }; }"
+    },
+    {
+      "name": "#item",
+      "type": "{ item: DropdownItem; active: boolean; }"
+    }
+  ],
+  "Tabs": [
+    {
+      "name": "items",
+      "type": "TabItem[]"
+    },
+    {
+      "name": "modelValue",
+      "type": "string"
+    },
+    {
+      "name": "activeKey",
+      "type": "string"
+    },
+    {
+      "name": "defaultActiveKey",
+      "type": "string"
+    },
+    {
+      "name": "orientation",
+      "type": "\"horizontal\" | \"vertical\""
+    },
+    {
+      "name": "onChange",
+      "type": "((args_0: string) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((args_0: string) => any)"
+    },
+    {
+      "name": "onUpdate:activeKey",
+      "type": "((args_0: string) => any)"
+    },
+    {
+      "name": "#label",
+      "type": "{ item: TabItem; }"
+    },
+    {
+      "name": "#panel",
+      "type": "{ item: TabItem; }"
+    }
+  ],
+  "Collapse": [
+    {
+      "name": "items",
+      "type": "CollapseItem[]"
+    },
+    {
+      "name": "accordion",
+      "type": "boolean"
+    },
+    {
+      "name": "activeKey",
+      "type": "string | string[]"
+    },
+    {
+      "name": "modelValue",
+      "type": "string | string[]"
+    },
+    {
+      "name": "defaultActiveKey",
+      "type": "string | string[]"
+    },
+    {
+      "name": "onChange",
+      "type": "((args_0: string | string[]) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((args_0: string | string[]) => any)"
+    },
+    {
+      "name": "onUpdate:activeKey",
+      "type": "((args_0: string | string[]) => any)"
+    },
+    {
+      "name": "#title",
+      "type": "{ item: CollapseItem; }"
+    },
+    {
+      "name": "#panel",
+      "type": "{ item: CollapseItem; }"
+    }
+  ],
+  "Steps": [
+    {
+      "name": "items",
+      "type": "StepItem[]"
+    },
+    {
+      "name": "current",
+      "type": "number"
+    },
+    {
+      "name": "direction",
+      "type": "\"horizontal\" | \"vertical\""
+    },
+    {
+      "name": "onChange",
+      "type": "((index: number) => void)"
+    },
+    {
+      "name": "#title",
+      "type": "{ item: StepItem; index: number; }"
+    },
+    {
+      "name": "#description",
+      "type": "{ item: StepItem; index: number; }"
+    }
+  ],
+  "Timeline": [
+    {
+      "name": "items",
+      "type": "TimelineItem[]"
+    },
+    {
+      "name": "pending",
+      "type": "string"
+    },
+    {
+      "name": "#label",
+      "type": "{ item: TimelineItem; }"
+    },
+    {
+      "name": "#item",
+      "type": "{ item: TimelineItem; }"
+    },
+    {
+      "name": "#pending",
+      "type": "{}"
+    }
+  ],
+  "Descriptions": [
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "items",
+      "type": "DescriptionItem[]"
+    },
+    {
+      "name": "column",
+      "type": "number"
+    },
+    {
+      "name": "bordered",
+      "type": "boolean"
+    },
+    {
+      "name": "#title",
+      "type": "{}"
+    },
+    {
+      "name": "#label",
+      "type": "{ item: DescriptionItem; }"
+    },
+    {
+      "name": "#item",
+      "type": "{ item: DescriptionItem; }"
+    }
+  ],
+  "Calendar": [
+    {
+      "name": "modelValue",
+      "type": "Date"
+    },
+    {
+      "name": "defaultValue",
+      "type": "Date"
+    },
+    {
+      "name": "selectedDates",
+      "type": "Date[]"
+    },
+    {
+      "name": "mode",
+      "type": "CalendarMode"
+    },
+    {
+      "name": "defaultMode",
+      "type": "CalendarMode"
+    },
+    {
+      "name": "fullscreen",
+      "type": "boolean"
+    },
+    {
+      "name": "disabledDate",
+      "type": "((date: Date) => boolean)"
+    },
+    {
+      "name": "validRange",
+      "type": "[Date, Date]"
+    },
+    {
+      "name": "firstDayOfWeek",
+      "type": "0 | 1"
+    },
+    {
+      "name": "weekdayLabels",
+      "type": "string[]"
+    },
+    {
+      "name": "showToday",
+      "type": "boolean"
+    },
+    {
+      "name": "onChange",
+      "type": "((args_0: Date) => any)"
+    },
+    {
+      "name": "onSelect",
+      "type": "((args_0: Date, args_1: { source: \"keyboard\" | \"date\" | \"month\" | \"today\"; }) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((args_0: Date) => any)"
+    },
+    {
+      "name": "onUpdate:mode",
+      "type": "((args_0: CalendarMode) => any)"
+    },
+    {
+      "name": "onPanelChange",
+      "type": "((args_0: Date, args_1: CalendarMode) => any)"
+    },
+    {
+      "name": "#header",
+      "type": "{ value: Date; mode: CalendarMode; onChange: (date: Date, next?: CalendarMode | undefined) => void; onModeChange: (m: CalendarMode) => void; }"
+    },
+    {
+      "name": "#cell",
+      "type": "{ date: Date; info: CalendarCellInfo; }"
+    }
+  ],
+  "Carousel": [
+    {
+      "name": "items",
+      "type": "unknown[]"
+    },
+    {
+      "name": "autoplay",
+      "type": "boolean"
+    },
+    {
+      "name": "autoplaySpeed",
+      "type": "number"
+    },
+    {
+      "name": "pauseOnHover",
+      "type": "boolean"
+    },
+    {
+      "name": "effect",
+      "type": "CarouselEffect"
+    },
+    {
+      "name": "dots",
+      "type": "boolean"
+    },
+    {
+      "name": "dotPosition",
+      "type": "DotPosition"
+    },
+    {
+      "name": "arrows",
+      "type": "boolean"
+    },
+    {
+      "name": "infinite",
+      "type": "boolean"
+    },
+    {
+      "name": "draggable",
+      "type": "boolean"
+    },
+    {
+      "name": "speed",
+      "type": "number"
+    },
+    {
+      "name": "current",
+      "type": "number"
+    },
+    {
+      "name": "modelValue",
+      "type": "number"
+    },
+    {
+      "name": "defaultCurrent",
+      "type": "number"
+    },
+    {
+      "name": "aspectRatio",
+      "type": "number"
+    },
+    {
+      "name": "label",
+      "type": "string"
+    },
+    {
+      "name": "onChange",
+      "type": "((args_0: number) => any)"
+    },
+    {
+      "name": "onUpdate:modelValue",
+      "type": "((args_0: number) => any)"
+    },
+    {
+      "name": "onBeforeChange",
+      "type": "((args_0: number, args_1: number) => any)"
+    },
+    {
+      "name": "onAfterChange",
+      "type": "((args_0: number) => any)"
+    },
+    {
+      "name": "onUpdate:current",
+      "type": "((args_0: number) => any)"
+    },
+    {
+      "name": "#item",
+      "type": "{ item: unknown; index: number; }"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "List": [
+    {
+      "name": "dataSource",
+      "type": "T[]"
+    },
+    {
+      "name": "rowKey",
+      "type": "keyof T | ((item: T, index: number) => string | number)"
+    },
+    {
+      "name": "header",
+      "type": "string"
+    },
+    {
+      "name": "footer",
+      "type": "string"
+    },
+    {
+      "name": "bordered",
+      "type": "boolean"
+    },
+    {
+      "name": "split",
+      "type": "boolean"
+    },
+    {
+      "name": "size",
+      "type": "\"sm\" | \"md\" | \"lg\""
+    },
+    {
+      "name": "loading",
+      "type": "boolean"
+    },
+    {
+      "name": "loadingRows",
+      "type": "number"
+    },
+    {
+      "name": "emptyText",
+      "type": "string"
+    },
+    {
+      "name": "grid",
+      "type": "ListGridConfig"
+    },
+    {
+      "name": "pagination",
+      "type": "boolean | ListPaginationConfig"
+    },
+    {
+      "name": "height",
+      "type": "number"
+    },
+    {
+      "name": "onEndReached",
+      "type": "(() => any)"
+    }
+  ],
+  "Listy": [
+    {
+      "name": "items",
+      "type": "T[]"
+    },
+    {
+      "name": "itemKey",
+      "type": "((item: T, index: number) => string | number)"
+    },
+    {
+      "name": "height",
+      "type": "number"
+    },
+    {
+      "name": "itemHeight",
+      "type": "number"
+    },
+    {
+      "name": "dynamicHeight",
+      "type": "boolean"
+    },
+    {
+      "name": "overscan",
+      "type": "number"
+    },
+    {
+      "name": "endReachedThreshold",
+      "type": "number"
+    },
+    {
+      "name": "emptyText",
+      "type": "string"
+    },
+    {
+      "name": "footer",
+      "type": "string"
+    },
+    {
+      "name": "split",
+      "type": "boolean"
+    },
+    {
+      "name": "onEndReached",
+      "type": "(() => any)"
+    },
+    {
+      "name": "onVisibleRangeChange",
+      "type": "((args_0: { start: number; end: number; }) => any)"
+    }
+  ],
+  "Masonry": [
+    {
+      "name": "items",
+      "type": "T[]"
+    },
+    {
+      "name": "dataSource",
+      "type": "T[]"
+    },
+    {
+      "name": "itemKey",
+      "type": "((item: T, index: number) => string | number)"
+    },
+    {
+      "name": "columns",
+      "type": "MasonryColumns"
+    },
+    {
+      "name": "gap",
+      "type": "number | [number, number]"
+    },
+    {
+      "name": "sequential",
+      "type": "boolean"
+    },
+    {
+      "name": "onLayout",
+      "type": "((args_0: { columns: number; height: number; }) => any)"
+    }
+  ],
+  "QRCode": [
+    {
+      "name": "value",
+      "type": "string"
+    },
+    {
+      "name": "size",
+      "type": "number"
+    },
+    {
+      "name": "type",
+      "type": "\"svg\" | \"canvas\""
+    },
+    {
+      "name": "errorLevel",
+      "type": "QRErrorLevel"
+    },
+    {
+      "name": "color",
+      "type": "string"
+    },
+    {
+      "name": "bgColor",
+      "type": "string"
+    },
+    {
+      "name": "icon",
+      "type": "string"
+    },
+    {
+      "name": "iconSize",
+      "type": "number"
+    },
+    {
+      "name": "bordered",
+      "type": "boolean"
+    },
+    {
+      "name": "margin",
+      "type": "number"
+    },
+    {
+      "name": "status",
+      "type": "QRCodeStatus"
+    },
+    {
+      "name": "onRefresh",
+      "type": "(() => void)"
+    },
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "#status",
+      "type": "{ status: \"loading\" | \"expired\" | \"scanned\"; onRefresh: (() => void) | undefined; }"
+    }
+  ],
+  "Statistic": [
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "value",
+      "type": "string | number"
+    },
+    {
+      "name": "precision",
+      "type": "number"
+    },
+    {
+      "name": "groupSeparator",
+      "type": "string"
+    },
+    {
+      "name": "decimalSeparator",
+      "type": "string"
+    },
+    {
+      "name": "prefix",
+      "type": "string"
+    },
+    {
+      "name": "suffix",
+      "type": "string"
+    },
+    {
+      "name": "formatter",
+      "type": "((value: string | number) => string | number)"
+    },
+    {
+      "name": "loading",
+      "type": "boolean"
+    },
+    {
+      "name": "valueStyle",
+      "type": "CSSProperties"
+    },
+    {
+      "name": "trend",
+      "type": "\"up\" | \"down\""
+    },
+    {
+      "name": "trendLabel",
+      "type": "string"
+    },
+    {
+      "name": "size",
+      "type": "\"sm\" | \"md\" | \"lg\""
+    },
+    {
+      "name": "#title",
+      "type": "{}"
+    },
+    {
+      "name": "#prefix",
+      "type": "{}"
+    },
+    {
+      "name": "#value",
+      "type": "{ value: string | number; }"
+    },
+    {
+      "name": "#suffix",
+      "type": "{}"
+    },
+    {
+      "name": "#trendLabel",
+      "type": "{}"
+    }
+  ],
+  "Countdown": [
+    {
+      "name": "value",
+      "type": "number | Date"
+    },
+    {
+      "name": "format",
+      "type": "string"
+    },
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "prefix",
+      "type": "string"
+    },
+    {
+      "name": "suffix",
+      "type": "string"
+    },
+    {
+      "name": "loading",
+      "type": "boolean"
+    },
+    {
+      "name": "valueStyle",
+      "type": "CSSProperties"
+    },
+    {
+      "name": "size",
+      "type": "\"sm\" | \"md\" | \"lg\""
+    },
+    {
+      "name": "onChange",
+      "type": "((args_0: number) => any)"
+    },
+    {
+      "name": "onFinish",
+      "type": "(() => any)"
+    },
+    {
+      "name": "#prefix",
+      "type": "{}"
+    },
+    {
+      "name": "#suffix",
+      "type": "{}"
+    },
+    {
+      "name": "#title",
+      "type": "{}"
+    }
+  ],
+  "Table": [
+    {
+      "name": "columns",
+      "type": "TableColumn<T>[]"
+    },
+    {
+      "name": "scrollHeight",
+      "type": "string | number"
+    },
+    {
+      "name": "virtual",
+      "type": "boolean | { rowHeight: number; }"
+    },
+    {
+      "name": "dataSource",
+      "type": "T[]"
+    },
+    {
+      "name": "rowKey",
+      "type": "keyof T | ((record: T) => Key)"
+    },
+    {
+      "name": "loading",
+      "type": "boolean"
+    },
+    {
+      "name": "emptyText",
+      "type": "string | number"
+    },
+    {
+      "name": "mode",
+      "type": "\"client\" | \"server\""
+    },
+    {
+      "name": "pageSize",
+      "type": "number"
+    },
+    {
+      "name": "currentPage",
+      "type": "number"
+    },
+    {
+      "name": "total",
+      "type": "number"
+    },
+    {
+      "name": "pageSizeOptions",
+      "type": "number[]"
+    },
+    {
+      "name": "rowSelection",
+      "type": "{ selectedRowKeys: Key[]; onChange: (keys: Key[], rows: T[]) => void; }"
+    },
+    {
+      "name": "expandable",
+      "type": "TableExpandable<T>"
+    },
+    {
+      "name": "onChange",
+      "type": "((args_0: TableChange) => any)"
+    },
+    {
+      "name": "onUpdate:pageSize",
+      "type": "((args_0: number) => any)"
+    },
+    {
+      "name": "onUpdate:currentPage",
+      "type": "((args_0: number) => any)"
+    }
+  ],
+  "Image": [
+    {
+      "name": "src",
+      "type": "string"
+    },
+    {
+      "name": "alt",
+      "type": "string"
+    },
+    {
+      "name": "preview",
+      "type": "boolean | ImagePreviewConfig"
+    },
+    {
+      "name": "fallback",
+      "type": "string"
+    },
+    {
+      "name": "placeholder",
+      "type": "string | boolean"
+    },
+    {
+      "name": "fit",
+      "type": "ObjectFit"
+    },
+    {
+      "name": "rounded",
+      "type": "number | boolean"
+    },
+    {
+      "name": "width",
+      "type": "string | number"
+    },
+    {
+      "name": "height",
+      "type": "string | number"
+    },
+    {
+      "name": "loading",
+      "type": "\"lazy\" | \"eager\""
+    },
+    {
+      "name": "onError",
+      "type": "((args_0: Event) => any)"
+    },
+    {
+      "name": "onLoad",
+      "type": "((args_0: Event) => any)"
+    },
+    {
+      "name": "onPreviewOpen",
+      "type": "(() => any)"
+    },
+    {
+      "name": "onVisibleChange",
+      "type": "((args_0: boolean) => any)"
+    },
+    {
+      "name": "#placeholder",
+      "type": "{}"
+    },
+    {
+      "name": "#mask",
+      "type": "{}"
+    }
+  ],
+  "ImagePreviewGroup": [
+    {
+      "name": "items",
+      "type": "(string | { src: string; previewSrc?: string | undefined; })[]"
+    },
+    {
+      "name": "current",
+      "type": "number"
+    },
+    {
+      "name": "visible",
+      "type": "boolean"
+    },
+    {
+      "name": "onChange",
+      "type": "((args_0: number) => any)"
+    },
+    {
+      "name": "onUpdate:current",
+      "type": "((args_0: number) => any)"
+    },
+    {
+      "name": "onVisibleChange",
+      "type": "((args_0: boolean) => any)"
+    },
+    {
+      "name": "onUpdate:visible",
+      "type": "((args_0: boolean) => any)"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Splitter": [
+    {
+      "name": "layout",
+      "type": "\"horizontal\" | \"vertical\""
+    },
+    {
+      "name": "lazy",
+      "type": "boolean"
+    },
+    {
+      "name": "onResize",
+      "type": "((args_0: number[]) => any)"
+    },
+    {
+      "name": "onResizeStart",
+      "type": "((args_0: number[]) => any)"
+    },
+    {
+      "name": "onResizeEnd",
+      "type": "((args_0: number[]) => any)"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Watermark": [
+    {
+      "name": "content",
+      "type": "string | string[]"
+    },
+    {
+      "name": "image",
+      "type": "string"
+    },
+    {
+      "name": "width",
+      "type": "number"
+    },
+    {
+      "name": "height",
+      "type": "number"
+    },
+    {
+      "name": "rotate",
+      "type": "number"
+    },
+    {
+      "name": "zIndex",
+      "type": "number"
+    },
+    {
+      "name": "gap",
+      "type": "[number, number]"
+    },
+    {
+      "name": "offset",
+      "type": "[number, number]"
+    },
+    {
+      "name": "font",
+      "type": "WatermarkFont"
+    },
+    {
+      "name": "fullscreen",
+      "type": "boolean"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Tooltip": [
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "placement",
+      "type": "TooltipPlacement"
+    },
+    {
+      "name": "open",
+      "type": "boolean"
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean"
+    },
+    {
+      "name": "onUpdate:open",
+      "type": "((open: boolean) => any)"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    },
+    {
+      "name": "#title",
+      "type": "{}"
+    }
+  ],
+  "Popover": [
+    {
+      "name": "content",
+      "type": "string"
+    },
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "arrow",
+      "type": "boolean"
+    },
+    {
+      "name": "trigger",
+      "type": "OverlayTrigger | OverlayTrigger[]"
+    },
+    {
+      "name": "placement",
+      "type": "PopupPlacement"
+    },
+    {
+      "name": "open",
+      "type": "boolean"
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean"
+    },
+    {
+      "name": "mouseEnterDelay",
+      "type": "number"
+    },
+    {
+      "name": "mouseLeaveDelay",
+      "type": "number"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "overlayClassName",
+      "type": "string"
+    },
+    {
+      "name": "overlayStyle",
+      "type": "CSSProperties"
+    },
+    {
+      "name": "onUpdate:open",
+      "type": "((value: boolean) => any)"
+    },
+    {
+      "name": "#default",
+      "type": "{ open: boolean; triggerProps: { 'aria-expanded': boolean; 'aria-controls': string | undefined; 'aria-haspopup': \"dialog\" | \"menu\"; }; }"
+    },
+    {
+      "name": "#title",
+      "type": "{}"
+    },
+    {
+      "name": "#content",
+      "type": "{}"
+    }
+  ],
+  "Popconfirm": [
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "description",
+      "type": "string"
+    },
+    {
+      "name": "icon",
+      "type": "string"
+    },
+    {
+      "name": "okText",
+      "type": "string"
+    },
+    {
+      "name": "cancelText",
+      "type": "string"
+    },
+    {
+      "name": "okType",
+      "type": "\"primary\" | \"danger\""
+    },
+    {
+      "name": "showCancel",
+      "type": "boolean"
+    },
+    {
+      "name": "errorText",
+      "type": "string"
+    },
+    {
+      "name": "onConfirm",
+      "type": "((event: MouseEvent) => void | Promise<void>)"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean"
+    },
+    {
+      "name": "placement",
+      "type": "PopupPlacement"
+    },
+    {
+      "name": "open",
+      "type": "boolean"
+    },
+    {
+      "name": "defaultOpen",
+      "type": "boolean"
+    },
+    {
+      "name": "mouseEnterDelay",
+      "type": "number"
+    },
+    {
+      "name": "mouseLeaveDelay",
+      "type": "number"
+    },
+    {
+      "name": "overlayClassName",
+      "type": "string"
+    },
+    {
+      "name": "overlayStyle",
+      "type": "CSSProperties"
+    },
+    {
+      "name": "onCancel",
+      "type": "((event: MouseEvent) => any)"
+    },
+    {
+      "name": "onUpdate:open",
+      "type": "((value: boolean) => any)"
+    },
+    {
+      "name": "#default",
+      "type": "{ open: boolean; triggerProps: { 'aria-expanded': boolean; 'aria-controls': string | undefined; 'aria-haspopup': \"dialog\" | \"menu\"; }; }"
+    },
+    {
+      "name": "#icon",
+      "type": "{}"
+    },
+    {
+      "name": "#title",
+      "type": "{}"
+    },
+    {
+      "name": "#description",
+      "type": "{}"
+    },
+    {
+      "name": "#error",
+      "type": "{}"
+    },
+    {
+      "name": "#cancelText",
+      "type": "{}"
+    },
+    {
+      "name": "#okText",
+      "type": "{}"
+    }
+  ],
+  "Message": [
+    {
+      "name": "type",
+      "type": "MessageType"
+    },
+    {
+      "name": "content",
+      "type": "string"
+    },
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "onClose",
+      "type": "(() => any)"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Notification": [
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "description",
+      "type": "string"
+    },
+    {
+      "name": "type",
+      "type": "MessageType"
+    },
+    {
+      "name": "placement",
+      "type": "NotificationPlacement"
+    },
+    {
+      "name": "onClose",
+      "type": "(() => void)"
+    },
+    {
+      "name": "#title",
+      "type": "{}"
+    },
+    {
+      "name": "#description",
+      "type": "{}"
+    }
+  ],
+  "Modal": [
+    {
+      "name": "open",
+      "type": "boolean"
+    },
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "description",
+      "type": "string"
+    },
+    {
+      "name": "okText",
+      "type": "string"
+    },
+    {
+      "name": "cancelText",
+      "type": "string"
+    },
+    {
+      "name": "confirmLoading",
+      "type": "boolean"
+    },
+    {
+      "name": "footer",
+      "type": "string | null"
+    },
+    {
+      "name": "maskClosable",
+      "type": "boolean"
+    },
+    {
+      "name": "closeOnEscape",
+      "type": "boolean"
+    },
+    {
+      "name": "width",
+      "type": "string | number"
+    },
+    {
+      "name": "onClose",
+      "type": "(() => any)"
+    },
+    {
+      "name": "onUpdate:open",
+      "type": "((value: boolean) => any)"
+    },
+    {
+      "name": "onOk",
+      "type": "(() => any)"
+    },
+    {
+      "name": "#title",
+      "type": "{}"
+    },
+    {
+      "name": "#description",
+      "type": "{}"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    },
+    {
+      "name": "#footer",
+      "type": "{}"
+    }
+  ],
+  "Drawer": [
+    {
+      "name": "open",
+      "type": "boolean"
+    },
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "placement",
+      "type": "\"left\" | \"right\" | \"top\" | \"bottom\""
+    },
+    {
+      "name": "width",
+      "type": "string | number"
+    },
+    {
+      "name": "height",
+      "type": "string | number"
+    },
+    {
+      "name": "maskClosable",
+      "type": "boolean"
+    },
+    {
+      "name": "closeOnEscape",
+      "type": "boolean"
+    },
+    {
+      "name": "onClose",
+      "type": "(() => any)"
+    },
+    {
+      "name": "onUpdate:open",
+      "type": "((open: boolean) => any)"
+    },
+    {
+      "name": "#title",
+      "type": "{}"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Tour": [
+    {
+      "name": "steps",
+      "type": "TourStep[]"
+    },
+    {
+      "name": "open",
+      "type": "boolean"
+    },
+    {
+      "name": "current",
+      "type": "number"
+    },
+    {
+      "name": "defaultCurrent",
+      "type": "number"
+    },
+    {
+      "name": "mask",
+      "type": "boolean"
+    },
+    {
+      "name": "type",
+      "type": "\"primary\" | \"default\""
+    },
+    {
+      "name": "arrow",
+      "type": "boolean"
+    },
+    {
+      "name": "gap",
+      "type": "number"
+    },
+    {
+      "name": "radius",
+      "type": "number"
+    },
+    {
+      "name": "closable",
+      "type": "boolean"
+    },
+    {
+      "name": "zIndex",
+      "type": "number"
+    },
+    {
+      "name": "scrollIntoViewOptions",
+      "type": "boolean | ScrollIntoViewOptions"
+    },
+    {
+      "name": "onClose",
+      "type": "((current: number) => any)"
+    },
+    {
+      "name": "onChange",
+      "type": "((current: number) => any)"
+    },
+    {
+      "name": "onUpdate:open",
+      "type": "((open: boolean) => any)"
+    },
+    {
+      "name": "onUpdate:current",
+      "type": "((current: number) => any)"
+    },
+    {
+      "name": "onFinish",
+      "type": "(() => any)"
+    },
+    {
+      "name": "#cover",
+      "type": "{ step: TourStep; current: number; }"
+    },
+    {
+      "name": "#title",
+      "type": "{ step: TourStep; current: number; }"
+    },
+    {
+      "name": "#description",
+      "type": "{ step: TourStep; current: number; }"
+    },
+    {
+      "name": "#indicators",
+      "type": "{ current: number; total: number; }"
+    },
+    {
+      "name": "#prevButton",
+      "type": "{ step: TourStep; current: number; }"
+    },
+    {
+      "name": "#nextButton",
+      "type": "{ step: TourStep; current: number; }"
+    }
+  ],
+  "AnimatedList": [
+    {
+      "name": "items",
+      "type": "readonly T[]"
+    },
+    {
+      "name": "getItemKey",
+      "type": "((item: T, index: number) => PropertyKey)"
+    },
+    {
+      "name": "staggerDelay",
+      "type": "number"
+    },
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "itemClassName",
+      "type": "string"
+    }
+  ],
+  "BlurFade": [
+    {
+      "name": "delay",
+      "type": "number"
+    },
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "blur",
+      "type": "number"
+    },
+    {
+      "name": "offsetY",
+      "type": "number"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "BorderBeam": [
+    {
+      "name": "color",
+      "type": "string"
+    },
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "paused",
+      "type": "boolean"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Confetti": [
+    {
+      "name": "active",
+      "type": "boolean"
+    },
+    {
+      "name": "count",
+      "type": "number"
+    },
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "colors",
+      "type": "string[]"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Expand": [
+    {
+      "name": "open",
+      "type": "boolean"
+    },
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "FadeIn": [
+    {
+      "name": "delay",
+      "type": "number"
+    },
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "FlipCard": [
+    {
+      "name": "front",
+      "type": "string"
+    },
+    {
+      "name": "back",
+      "type": "string"
+    },
+    {
+      "name": "flipped",
+      "type": "boolean"
+    },
+    {
+      "name": "direction",
+      "type": "\"horizontal\" | \"vertical\""
+    },
+    {
+      "name": "#front",
+      "type": "{}"
+    },
+    {
+      "name": "#back",
+      "type": "{}"
+    }
+  ],
+  "FlipIn": [
+    {
+      "name": "direction",
+      "type": "\"x\" | \"y\""
+    },
+    {
+      "name": "delay",
+      "type": "number"
+    },
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Glow": [
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "color",
+      "type": "string"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "HoverLift": [
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "lift",
+      "type": "number"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Marquee": [
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "direction",
+      "type": "\"left\" | \"right\""
+    },
+    {
+      "name": "pauseOnHover",
+      "type": "boolean"
+    },
+    {
+      "name": "gradient",
+      "type": "boolean"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "NumberTicker": [
+    {
+      "name": "value",
+      "type": "number"
+    },
+    {
+      "name": "startValue",
+      "type": "number"
+    },
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "delay",
+      "type": "number"
+    },
+    {
+      "name": "decimals",
+      "type": "number"
+    },
+    {
+      "name": "locale",
+      "type": "string"
+    },
+    {
+      "name": "prefix",
+      "type": "string"
+    },
+    {
+      "name": "suffix",
+      "type": "string"
+    }
+  ],
+  "Press": [
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Pulse": [
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "ScaleIn": [
+    {
+      "name": "startScale",
+      "type": "number"
+    },
+    {
+      "name": "delay",
+      "type": "number"
+    },
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "ScrollReveal": [
+    {
+      "name": "direction",
+      "type": "\"left\" | \"right\" | \"up\" | \"down\""
+    },
+    {
+      "name": "distance",
+      "type": "number"
+    },
+    {
+      "name": "delay",
+      "type": "number"
+    },
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "threshold",
+      "type": "number"
+    },
+    {
+      "name": "rootMargin",
+      "type": "string"
+    },
+    {
+      "name": "once",
+      "type": "boolean"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Shake": [
+    {
+      "name": "active",
+      "type": "boolean"
+    },
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Shimmer": [
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "highlight",
+      "type": "string"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "SlideIn": [
+    {
+      "name": "direction",
+      "type": "\"left\" | \"right\" | \"up\" | \"down\""
+    },
+    {
+      "name": "distance",
+      "type": "number"
+    },
+    {
+      "name": "delay",
+      "type": "number"
+    },
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "Stagger": [
+    {
+      "name": "staggerDelay",
+      "type": "number"
+    },
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "itemClassName",
+      "type": "string"
+    },
+    {
+      "name": "items",
+      "type": "readonly T[]"
+    },
+    {
+      "name": "getItemKey",
+      "type": "((item: T, index: number) => PropertyKey)"
+    }
+  ],
+  "Transition": [
+    {
+      "name": "in",
+      "type": "boolean"
+    },
+    {
+      "name": "timeout",
+      "type": "number"
+    },
+    {
+      "name": "appear",
+      "type": "boolean"
+    },
+    {
+      "name": "mountOnEnter",
+      "type": "boolean"
+    },
+    {
+      "name": "unmountOnExit",
+      "type": "boolean"
+    },
+    {
+      "name": "animation",
+      "type": "TransitionAnimation"
+    },
+    {
+      "name": "classNames",
+      "type": "TransitionClassNames"
+    },
+    {
+      "name": "childrenClassName",
+      "type": "string"
+    },
+    {
+      "name": "exit",
+      "type": "string"
+    },
+    {
+      "name": "onEnter",
+      "type": "((node: HTMLDivElement) => void)"
+    },
+    {
+      "name": "onEntered",
+      "type": "((node: HTMLDivElement) => void)"
+    },
+    {
+      "name": "onExit",
+      "type": "((node: HTMLDivElement) => void)"
+    },
+    {
+      "name": "onExited",
+      "type": "((node: HTMLDivElement) => void)"
+    },
+    {
+      "name": "#exit",
+      "type": "{}"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "TransitionGroup": [
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "TypingAnimation": [
+    {
+      "name": "words",
+      "type": "string[]"
+    },
+    {
+      "name": "typeSpeed",
+      "type": "number"
+    },
+    {
+      "name": "deleteSpeed",
+      "type": "number"
+    },
+    {
+      "name": "pauseDuration",
+      "type": "number"
+    },
+    {
+      "name": "loop",
+      "type": "boolean"
+    },
+    {
+      "name": "cursor",
+      "type": "boolean"
+    }
+  ],
+  "Wobble": [
+    {
+      "name": "active",
+      "type": "boolean"
+    },
+    {
+      "name": "duration",
+      "type": "number"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    }
+  ],
+  "ListItem": [
+    {
+      "name": "actions",
+      "type": "string[]"
+    },
+    {
+      "name": "extra",
+      "type": "string"
+    },
+    {
+      "name": "#default",
+      "type": "{}"
+    },
+    {
+      "name": "#actions",
+      "type": "{}"
+    },
+    {
+      "name": "#action",
+      "type": "{ action: string; index: number; }"
+    },
+    {
+      "name": "#extra",
+      "type": "{}"
+    }
+  ],
+  "Form": [
+    {
+      "name": "useForm",
+      "type": "<T extends FieldValues = FieldValues>(options?: UseFormOptions<T> | undefined) => { register: (name: string, rules?: RegisterOptions<T> | undefined) => { name: string; ref: (element: unknown) => void; onBlur: () => void; value: {} | undefined; checked: boolean | undefined; onInput(event: Event): void; onChange(event: Event): void; }; control: Control<T>; watch: (name?: string | undefined) => unknown; readonly formState: FormState<T>; readonly unregister: (name: string, keepValue?: boolean | undefined) => void; readonly handleSubmit: (onValid: (values: T) => void | Promise<void>, onInvalid?: ((errors: FieldErrors<T>) => void) | undefined) => (event?: { preventDefault?: (() => void) | undefined; } | undefined) => Promise<void>; readonly getValues: () => T; readonly reset: (values?: Partial<T> | undefined) => void; trigger: (name?: string | undefined) => Promise<boolean>; setValue: (name: string, value: unknown, options?: { shouldValidate?: boolean | undefined; } | undefined) => void; }"
+    },
+    {
+      "name": "useFormContext",
+      "type": "<T extends FieldValues = FieldValues>() => { register: (name: string, rules?: RegisterOptions<T> | undefined) => { name: string; ref: (element: unknown) => void; onBlur: () => void; value: {} | undefined; checked: boolean | undefined; onInput(event: Event): void; onChange(event: Event): void; }; control: Control<T>; watch: (name?: string | undefined) => unknown; readonly formState: FormState<T>; readonly unregister: (name: string, keepValue?: boolean | undefined) => void; readonly handleSubmit: (onValid: (values: T) => void | Promise<void>, onInvalid?: ((errors: FieldErrors<T>) => void) | undefined) => (event?: { preventDefault?: (() => void) | undefined; } | undefined) => Promise<void>; readonly getValues: () => T; readonly reset: (values?: Partial<T> | undefined) => void; trigger: (name?: string | undefined) => Promise<boolean>; setValue: (name: string, value: unknown, options?: { shouldValidate?: boolean | undefined; } | undefined) => void; }"
+    },
+    {
+      "name": "useFieldArray",
+      "type": "<T extends FieldValues = FieldValues, Item extends FieldValues = FieldValues>({ control, name, }: { control: Control<T>; name: string; }) => { fields: ComputedRef<(Item & { id: string; })[]>; append: (value: Item) => void; prepend: (value: Item) => void; insert: (index: number, value: Item) => void; remove: (index?: number | undefined) => void; swap: (from: number, to: number) => void; move: (from: number, to: number) => void; update: (index: number, value: Item) => void; replace: (next: Item[]) => void; }"
+    },
+    {
+      "name": "useWatch",
+      "type": "<T extends FieldValues = FieldValues>({ control, name, }: { control: Control<T>; name: string; }) => ComputedRef<unknown>"
+    }
+  ],
+  "Locale": [
+    {
+      "name": "createLocale",
+      "type": "(locale: string, messages: Partial<LocaleMessages>, base?: Locale | undefined, formatLocale?: string | undefined) => Locale"
+    },
+    {
+      "name": "createTranslator",
+      "type": "(messages: LocaleMessages) => Translate"
+    },
+    {
+      "name": "enUS",
+      "type": "Locale"
+    },
+    {
+      "name": "locales",
+      "type": "Readonly<Record<string, Locale>>"
+    },
+    {
+      "name": "useLocale",
+      "type": "() => { locale: string; formatLocale: string; messages: LocaleMessages; t: Translate; }"
+    },
+    {
+      "name": "zhCN",
+      "type": "Locale"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+.at-progress { display: flex; width: 100%; align-items: center; gap: 10px; color: var(--at-color-subtle); font-size: 13px; }
+.at-progress__track { flex: 1; overflow: hidden; height: 8px; border-radius: 99px; background: var(--at-color-surface-muted); }
+.at-progress__bar { display: block; height: 100%; border-radius: inherit; background: var(--at-color-primary); transition: width var(--at-motion-slow) var(--at-ease-emphasized), background-color var(--at-motion-base) var(--at-ease-standard); }
+.at-progress--success .at-progress__bar { background: var(--at-color-success); }
+.at-progress--exception .at-progress__bar { background: var(--at-color-danger); }
+.at-progress--active .at-progress__bar { background-image: linear-gradient(45deg, rgb(255 255 255 / 24%) 25%, transparent 25%, transparent 50%, rgb(255 255 255 / 24%) 50%, rgb(255 255 255 / 24%) 75%, transparent 75%); background-size: 18px 18px; animation: at-progress-stripes 1s linear infinite; }
+.at-progress__info { min-width: 36px; text-align: right; }
+@keyframes at-progress-stripes { to { background-position: 18px 0; } }
+.at-progress--radial { position: relative; display: inline-grid; width: 112px; max-width: 100%; place-items: center; }
+.at-progress--radial svg { display: block; width: 100%; }
+.at-progress__ring-track { stroke: var(--at-color-surface-muted); }
+.at-progress__ring:not([stroke]) { stroke: var(--at-color-primary); }
+.at-progress--success .at-progress__ring:not([stroke]) { stroke: var(--at-color-success); }
+.at-progress--exception .at-progress__ring:not([stroke]) { stroke: var(--at-color-danger); }
+.at-progress__ring-label { position: absolute; text-align: center; font-weight: var(--at-font-weight-medium); }

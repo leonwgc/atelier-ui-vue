@@ -1,0 +1,22 @@
+.at-input-wrap { position: relative; display: flex; align-items: center; column-gap: var(--at-space-2); min-width: 0; border: 1px solid var(--at-color-border); background: var(--at-color-surface); border-radius: var(--at-radius-sm); transition: border var(--at-transition), box-shadow var(--at-transition); }
+.at-input-wrap:focus-within { border-color: var(--at-color-primary); box-shadow: var(--at-focus-ring); }
+.at-input-wrap--sm { min-height: var(--at-control-height-sm); padding: 0 10px; }
+.at-input-wrap--md { min-height: var(--at-control-height-md); padding: 0 12px; }
+.at-input-wrap--lg { min-height: var(--at-control-height-lg); padding: 0 14px; }
+.at-input { flex: 1 1 0%; width: 100%; min-width: 0; padding: 0; border: 0; outline: 0; background: transparent; color: var(--at-color-text); font-size: var(--at-font-size-md); }
+.at-input::placeholder { color: var(--at-color-muted); }
+.at-input:focus-visible { outline: 0; }
+.at-input-wrap__adornment { display: inline-flex; flex: 0 0 auto; align-items: center; color: var(--at-color-muted); font-size: var(--at-font-size-md); }
+.at-input-wrap__clear { border: 0; background: transparent; color: var(--at-color-muted); font-size: 22px; line-height: 1; }
+
+.at-input-wrap:hover:not(.at-input-wrap--disabled):not(.at-input-wrap--error) { border-color: var(--at-color-primary); }
+.at-input-wrap--lg .at-input { font-size: var(--at-font-size-lg); }
+.at-input-wrap--error:focus-within { border-color: var(--at-color-danger); box-shadow: var(--at-focus-ring-danger); }
+.at-input:disabled { color: var(--at-color-disabled); cursor: not-allowed; }
+
+.at-input-wrap--filled { background: var(--at-color-surface-muted); border-color: transparent; }
+.at-input-wrap--borderless { border-color: transparent; background: transparent; }
+.at-input-wrap--borderless:hover:not(.at-input-wrap--disabled):not(.at-input-wrap--error) { border-color: transparent; }
+.at-input-wrap--underlined { border-width: 0 0 1px; border-radius: 0; background: transparent; }
+.at-input-wrap--error { border-color: var(--at-color-danger); }
+.at-input-wrap--disabled { background: var(--at-color-disabled-bg); }

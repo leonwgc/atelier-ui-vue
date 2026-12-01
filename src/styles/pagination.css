@@ -1,0 +1,4 @@
+.at-pagination { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; color: var(--at-color-muted); font-size: 13px; }
+.at-pagination__total { margin-right: auto; }
+.at-pagination .at-button { min-inline-size: var(--at-control-height-sm); padding-inline: var(--at-space-2); font: inherit; }
+.at-pagination .at-pagination__page--active { border-color: var(--at-color-primary); color: var(--at-color-primary); background: var(--at-color-primary-soft); }

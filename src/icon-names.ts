@@ -1,0 +1,17 @@
+export type IconName =
+  | 'plus'
+  | 'search'
+  | 'check'
+  | 'close'
+  | 'arrow-right'
+  | 'info'
+  | 'more'
+  | 'edit'
+  | 'copy'
+  | 'trash'
+  | 'home'
+  | 'folder'
+  | 'users'
+  | 'settings'
+  | 'chat'
+  | 'help';

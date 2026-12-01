@@ -1,0 +1,16 @@
+.at-upload { border: 1px dashed var(--at-color-border); border-radius: var(--at-radius-md); padding: 17px; background: var(--at-color-surface); transition: border-color .16s ease, background .16s ease; }
+.at-upload:hover { border-color: var(--at-color-border); background: var(--at-color-surface); }
+.at-upload--disabled { opacity: .55; cursor: not-allowed; }
+.at-upload__input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.at-upload__prompt { display: flex; align-items: center; gap: 12px; color: var(--at-color-subtle); }
+.at-upload__icon { display: grid; width: 34px; height: 34px; place-items: center; border-radius: var(--at-radius-md); color: var(--at-color-primary); background: color-mix(in srgb, var(--at-color-primary) 12%, var(--at-color-surface)); font-size: 19px; }
+.at-upload__prompt > div { display: flex; flex-direction: column; gap: 4px; }
+.at-upload__prompt strong { font-size: 13px; font-weight: 500; }
+.at-upload__prompt span:not(.at-upload__icon) { color: var(--at-color-muted); font-size: 11px; }
+.at-upload__prompt button, .at-upload__list li > button { border: 0; padding: 0; color: var(--at-color-primary); background: transparent; font: inherit; cursor: pointer; }
+.at-upload__prompt button:disabled { cursor: not-allowed; }
+.at-upload__list { display: grid; gap: 5px; margin: 14px 0 0; padding: 0; list-style: none; }
+.at-upload__list li { display: flex; justify-content: space-between; gap: 12px; border-radius: 6px; padding: 7px 9px; color: var(--at-color-subtle); background: var(--at-color-surface); font-size: 12px; }
+.at-upload__file { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.at-upload__file small { display: block; }
+.at-upload__file [role="alert"] { color: var(--at-color-danger); }

@@ -1,0 +1,17 @@
+.at-input-search__action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  min-height: 24px;
+  margin-inline-start: 4px;
+  padding: 0 4px;
+  border: 0;
+  border-radius: var(--at-radius-sm);
+  background: transparent;
+  color: var(--at-color-primary);
+  font: inherit;
+  cursor: pointer;
+}
+.at-input-search__action:hover:enabled { background: var(--at-color-surface-muted); }
+.at-input-search__action:disabled { color: var(--at-color-disabled); cursor: not-allowed; }

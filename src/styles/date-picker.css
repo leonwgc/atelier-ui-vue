@@ -1,0 +1,11 @@
+.at-date-picker { display: flex; width: min(100%, 320px); flex-direction: column; gap: 6px; }
+.at-date-picker__label { color: var(--at-color-subtle); font-size: 13px; font-weight: 500; }
+.at-date-picker__input { box-sizing: border-box; width: 100%; min-height: 39px; border: 1px solid var(--at-color-border); border-radius: var(--at-radius-md); padding: 7px 10px; color: var(--at-color-subtle); background: var(--at-color-surface); font: inherit; font-size: 14px; }
+.at-date-picker__input:focus { border-color: var(--at-color-primary); outline: 2px solid var(--at-color-primary); }
+.at-date-picker__input:disabled { color: var(--at-color-muted); background: var(--at-color-surface-muted); cursor: not-allowed; }
+.at-date-picker__input--error { border-color: var(--at-color-danger); }
+.at-date-picker__help { color: var(--at-color-muted); font-size: 12px; }
+.at-date-picker__help--error { color: var(--at-color-danger); }
+.at-date-range { display: flex; flex-wrap: wrap; gap: var(--at-space-3); }
+.at-date-range > .at-date-picker { flex: 1 1 10rem; min-width: 0; }
+.at-date-picker__panel { width: min(380px, calc(100vw - 24px)); max-width: calc(100vw - 24px); }

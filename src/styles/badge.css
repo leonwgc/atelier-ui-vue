@@ -1,0 +1,11 @@
+.at-badge { position: relative; display: inline-flex; }
+.at-badge__count { position: absolute; top: 0; right: 0; display: inline-flex; min-width: 19px; height: 19px; justify-content: center; align-items: center; transform: translate(50%, -50%); border: 2px solid var(--at-color-border); border-radius: 999px; padding: 0 5px; color: var(--at-color-on-accent); background: var(--at-color-danger); font-size: 11px; font-weight: 600; line-height: 1; white-space: nowrap; }
+.at-badge__count { animation: at-badge-pop 180ms var(--at-ease-emphasized) both; }
+.at-badge__count--dot { min-width: 9px; width: 9px; height: 9px; padding: 0; }
+.at-badge__count--success, .at-badge__status--success { background: var(--at-color-success); }
+.at-badge__count--processing, .at-badge__status--processing { background: var(--at-color-primary); }
+.at-badge__count--warning, .at-badge__status--warning { background: var(--at-color-warning); }
+.at-badge__count--error, .at-badge__status--error { background: var(--at-color-danger); }
+.at-badge__standalone { display: inline-flex; align-items: center; gap: 8px; color: var(--at-color-subtle); font-size: 13px; }
+.at-badge__status { width: 8px; height: 8px; border-radius: 50%; background: var(--at-color-muted); }
+@keyframes at-badge-pop { from { opacity: 0; scale: .7; } to { opacity: 1; scale: 1; } }

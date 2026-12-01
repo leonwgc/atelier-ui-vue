@@ -1,0 +1,10 @@
+.at-radio { display: inline-flex; position: relative; align-items: center; gap: 9px; min-height: 22px; color: var(--at-color-subtle); font-size: var(--at-font-size-md); cursor: pointer; }
+.at-radio__input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.at-radio__circle { display: grid; place-items: center; width: 16px; height: 16px; border: 1px solid var(--at-color-border); border-radius: 50%; background: var(--at-color-surface); }
+.at-radio__input:checked + .at-radio__circle { border: 5px solid var(--at-color-primary); }
+.at-radio__input:disabled + .at-radio__circle { opacity: .5; }
+.at-radio__input:focus-visible + .at-radio__circle { outline: 2px solid var(--at-color-primary); outline-offset: 2px; }
+.at-choice-group { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; }
+
+.at-radio:has(.at-radio__input:disabled) { color: var(--at-color-disabled); cursor: not-allowed; }
+.at-radio__input:not(:disabled):hover + .at-radio__circle { border-color: var(--at-color-primary); }
