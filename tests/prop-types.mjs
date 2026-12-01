@@ -1,3 +1,4 @@
+import ts from 'typescript';
 import { spawnSync } from 'node:child_process';
 import { mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -32,27 +33,36 @@ try {
     SplitterPanel: 'splitter',
   };
   // The catalog lists pages. Check the published types of their compound parts as well.
-  const declarations = [
-    'type Props<C> = C extends abstract new (...args: never[]) => { $props: infer P } ? P : C extends (props: infer P, ...args: never[]) => unknown ? P : {};',
-    'import { defineComponent } from "vue";',
-    'const Plain = defineComponent({});',
-    'type Standard = keyof Props<typeof Plain>;',
-    'type Covered<T extends never> = T;',
-  ];
+  const entry = (module) => join(root, 'dist/entries', module + '.d.ts');
+  const program = ts.createProgram([...new Set(Object.values(childModules).map(entry))], {
+    target: ts.ScriptTarget.ES2022,
+    module: ts.ModuleKind.ESNext,
+    moduleResolution: ts.ModuleResolutionKind.Bundler,
+    skipLibCheck: true,
+    strict: true,
+  });
+  const checker = program.getTypeChecker();
   for (const [name, module] of Object.entries(childModules)) {
-    declarations.push('import type {' + name + '} from "atelier-ui-vue/' + module + '";');
-    const covered = [...examples.get(name).keys()].map((n) => JSON.stringify(n)).join(' | ');
-    declarations.push(
-      'type Check' +
-        name +
-        ' = Covered<Exclude<keyof Props<typeof ' +
-        name +
-        '>, Standard | ' +
-        covered +
-        '>>;',
-    );
+    const file = program.getSourceFile(entry(module));
+    if (!file) throw new Error('Build the library declarations before running the property checks.');
+    const symbol = checker
+      .getExportsOfModule(checker.getSymbolAtLocation(file))
+      .find((s) => s.name === name);
+    const type = checker.getTypeOfSymbolAtLocation(symbol, file);
+    const instance = type.getConstructSignatures()[0]?.getReturnType();
+    const props = instance?.getProperty('$props') ?? type.getCallSignatures()[0]?.getParameters()[0];
+    if (!props) throw new Error('Missing public props on ' + name);
+    for (const property of checker.getTypeOfSymbolAtLocation(props, file).getProperties()) {
+      if (
+        property
+          .getDeclarations()
+          ?.every((declaration) => declaration.getSourceFile().fileName.includes('/node_modules/'))
+      )
+        continue;
+      if (!examples.get(name).has(property.name))
+        throw new Error('Missing ' + name + '.' + property.name);
+    }
   }
-  await writeFile(join(fixtures, 'coverage.ts'), declarations.join('\n'));
 
   // Generic SFC declarations can omit the slot map from the public instance.
   const extraSlots = {
@@ -79,7 +89,7 @@ try {
     config,
     JSON.stringify({
       extends: '../../tsconfig.json',
-      include: ['./*.vue', './coverage.ts'],
+      include: ['./*.vue'],
       exclude: [],
     }),
   );
