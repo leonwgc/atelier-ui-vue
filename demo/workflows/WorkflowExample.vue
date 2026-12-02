@@ -87,6 +87,7 @@ async function copySource() {
   border-bottom: 1px solid var(--at-color-border);
 }
 .workflow-example h2 {
+  font-weight: 600;
   margin: 0;
   font-size: 1.35rem;
 }

@@ -6,9 +6,11 @@ body {
   color: var(--at-color-text);
   background: var(--at-color-surface-muted);
   font-family: var(--at-font);
+  -webkit-font-smoothing: antialiased;
 }
 .docs {
   --rail: 240px;
+  --docs-mono: 'DM Mono', monospace;
   min-height: 100vh;
 }
 .docs.compact {
@@ -68,8 +70,7 @@ body {
   justify-content: space-between;
   padding: 12px 8px 6px;
   color: var(--at-color-subtle);
-  font-size: 12px;
-  font-weight: 700;
+  font: 500 12px/1.5 var(--docs-mono);
   cursor: pointer;
 }
 .sidebar nav a {
@@ -87,6 +88,7 @@ body {
   font-style: normal;
 }
 .sidebar nav a[aria-current],
+.guide-links a[aria-current],
 .results .active {
   background: var(--at-color-primary-soft);
   color: var(--at-color-primary);
@@ -135,10 +137,12 @@ body {
   padding: clamp(20px, 5vw, 60px) clamp(16px, 4vw, 48px);
 }
 .section-name {
+  font-family: var(--docs-mono);
   font-size: 13px;
   margin: 0;
 }
 .workspace > main > h1 {
+  font-weight: 600;
   font-size: clamp(30px, 4vw, 48px);
   margin: 8px 0 28px;
   letter-spacing: -0.035em;
@@ -160,6 +164,9 @@ body {
   justify-content: space-between;
   padding: 12px 18px;
   border-bottom: 1px solid var(--at-color-border);
+}
+.example-toolbar h2 {
+  font-weight: 600;
 }
 .example-toolbar h2,
 .api h2 {
@@ -195,6 +202,9 @@ body {
   padding: 9px;
   border-bottom: 1px solid var(--at-color-border);
   overflow-wrap: anywhere;
+}
+.api th {
+  font-weight: 600;
 }
 .api td:first-child {
   white-space: nowrap;
@@ -281,6 +291,7 @@ body {
   min-width: 0;
 }
 .prop-explorer > h2 {
+  font-weight: 600;
   margin: 0 0 12px;
   font-size: 18px;
 }
@@ -310,6 +321,14 @@ body {
   padding: 12px;
   background: var(--at-color-surface-muted);
 }
+.source code,
+.prop-code code,
+.api code,
+.overview code,
+.workflow-example pre code,
+.search-trigger kbd {
+  font-family: var(--docs-mono);
+}
 .code-tag {
   color: var(--at-color-primary);
 }
@@ -337,14 +356,13 @@ body {
   text-decoration: none;
   border-radius: var(--at-radius-sm);
   font-size: 14px;
-  font-weight: 600;
 }
 .guide-links a:hover {
   background: var(--at-color-surface-muted);
 }
+.sidebar nav a[aria-current],
 .guide-links a[aria-current] {
-  color: var(--at-color-primary);
-  background: var(--at-color-primary-soft);
+  font-weight: 600;
 }
 @media (min-width: 761px) {
   .compact .guide-links a {
@@ -359,6 +377,7 @@ body {
   gap: clamp(24px, 3vw, 38px);
 }
 .overview h2 {
+  font-weight: 600;
   margin: 0 0 16px;
   font-size: clamp(21px, 2.5vw, 29px);
   letter-spacing: -0.035em;
@@ -382,14 +401,14 @@ body {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 13px;
-  font-weight: 650;
+  font: 400 13px/1.5 var(--docs-mono);
   color: var(--at-color-subtle);
 }
 .overview-platform span {
   color: var(--at-color-muted);
 }
 .overview-intro h1 {
+  font-weight: 600;
   margin: 12px 0;
   font-size: clamp(34px, 5vw, 64px);
   line-height: 1.03;
@@ -430,7 +449,7 @@ body {
 }
 .overview-playground-heading a {
   color: inherit;
-  font-weight: 650;
+  font-weight: 600;
   text-decoration: none;
 }
 .overview-playground-heading a:hover,
@@ -484,7 +503,8 @@ body {
   margin: 0;
   font-size: clamp(28px, 3.6vw, 42px);
   line-height: 1.2;
-  font-weight: 650;
+  font-family: var(--docs-mono);
+  font-weight: 500;
   letter-spacing: -0.055em;
 }
 .overview-categories {
@@ -588,6 +608,9 @@ body {
   margin-inline-start: auto;
   flex: none;
   color: var(--at-color-primary);
+}
+.overview-workflows strong {
+  font-weight: 600;
 }
 .overview-workflows small {
   line-height: 1.5;
