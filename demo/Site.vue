@@ -14,6 +14,7 @@ import { Icon } from 'atelier-ui-vue/icon';
 import { ConfigProvider } from 'atelier-ui-vue/config-provider';
 import { Input as AtInput } from 'atelier-ui-vue/input';
 import { Modal } from 'atelier-ui-vue/modal';
+import Overview from './Overview.vue';
 import SourceCode from './SourceCode.vue';
 import PropExamples from './PropExamples.vue';
 import catalog from './catalog.json';
@@ -31,6 +32,7 @@ const sources = import.meta.glob<string>('./examples/*.vue', {
 const views = Object.fromEntries(
   catalog.map(({ name }) => [name, defineAsyncComponent(examples['./examples/' + name + '.vue'])]),
 );
+const Workflows = defineAsyncComponent(() => import('./Workflows.vue'));
 const platform = navigator.platform;
 const lang = ref(document.documentElement.lang === 'en-US' ? 'en-US' : 'zh-CN');
 const dark = ref(document.documentElement.dataset.atTheme === 'dark');
@@ -39,12 +41,29 @@ const tr = (zh: string, en: string) => (english.value ? en : zh);
 const route = ref(location.hash.slice(2).split('?')[0]);
 const property = ref(new URLSearchParams(location.hash.split('?')[1]).get('example') || '');
 function selectProperty(value: string) {
+  if (!current.value) return;
   property.value = value;
   const query = value ? '?' + new URLSearchParams({ example: value }) : '';
   history.replaceState(null, '', '#/' + current.value.slug + query);
 }
-const current = computed(() => catalog.find((c) => c.slug === route.value) ?? catalog[0]);
-const source = computed(() => sources['./examples/' + current.value.name + '.vue']);
+const current = computed(() => catalog.find((c) => c.slug === route.value));
+const isWorkflows = computed(() => route.value === 'workflows');
+const isOverview = computed(() => !isWorkflows.value && !current.value);
+const pageTitle = computed(
+  () =>
+    current.value?.name ??
+    (isWorkflows.value ? tr('业务场景', 'Workflows') : tr('组件总览', 'Overview')),
+);
+const source = computed(() =>
+  current.value ? sources['./examples/' + current.value.name + '.vue'] : '',
+);
+watch(
+  pageTitle,
+  (title) => {
+    document.title = title + ' · Atelier UI Vue';
+  },
+  { immediate: true },
+);
 const query = ref('');
 const search = ref(false);
 const searchInput = ref<{ focus: () => void } | null>(null);
@@ -72,6 +91,7 @@ function navigate(slug: string) {
   search.value = false;
 }
 function onHash() {
+  mobile.value = false;
   route.value = location.hash.slice(2).split('?')[0];
   property.value = new URLSearchParams(location.hash.split('?')[1]).get('example') || '';
   codeOpen.value = false;
@@ -83,9 +103,17 @@ function closeNavigation() {
   mobile.value = false;
   nextTick(() => document.querySelector<HTMLButtonElement>('.mobile-toggle')?.focus());
 }
-function openNavigation() {
+async function openNavigation() {
   mobile.value = true;
-  nextTick(() => sidebar.value?.querySelector<HTMLElement>('[aria-current="page"]')?.focus());
+  await nextTick();
+  // Move focus after the browser applies the workspace's inert state.
+  requestAnimationFrame(() => {
+    if (!mobile.value) return;
+    const target =
+      sidebar.value?.querySelector<HTMLElement>('[aria-current="page"]') ??
+      sidebar.value?.querySelector<HTMLElement>('.mobile-nav-close');
+    target?.focus();
+  });
 }
 function shortcut(e: KeyboardEvent) {
   if (mobile.value && e.key === 'Escape') {
@@ -167,7 +195,7 @@ onBeforeUnmount(() => {
     <div class="docs" :class="{ compact, mobile }">
       <aside id="docs-navigation" ref="sidebar" class="sidebar">
         <div class="sidebar-heading">
-          <a class="brand" href="#/button" aria-label="Atelier UI Vue" @click="mobile = false"
+          <a class="brand" href="#/overview" aria-label="Atelier UI Vue" @click="mobile = false"
             ><span aria-hidden="true">A</span><strong>Atelier UI <small>Vue</small></strong></a
           ><Button
             size="sm"
@@ -177,6 +205,22 @@ onBeforeUnmount(() => {
             @click="closeNavigation"
             ><template #icon><Icon name="close" :size="18" /></template
           ></Button>
+        </div>
+        <div class="guide-links">
+          <a
+            href="#/overview"
+            :aria-current="isOverview ? 'page' : undefined"
+            :title="tr('组件总览', 'Overview')"
+            @click="mobile = false"
+            ><Icon name="home" :size="17" /><span>{{ tr('组件总览', 'Overview') }}</span></a
+          >
+          <a
+            href="#/workflows"
+            :aria-current="isWorkflows ? 'page' : undefined"
+            :title="tr('业务场景', 'Workflows')"
+            @click="mobile = false"
+            ><Icon name="folder" :size="17" /><span>{{ tr('业务场景', 'Workflows') }}</span></a
+          >
         </div>
         <nav :aria-label="tr('组件导航', 'Components')">
           <section v-for="group in groups" :key="group">
@@ -197,7 +241,7 @@ onBeforeUnmount(() => {
                 :href="'#/' + item.slug"
                 :title="item.name"
                 :aria-label="english || !item.zh ? item.name : item.name + ' ' + item.zh"
-                :aria-current="current.slug === item.slug ? 'page' : undefined"
+                :aria-current="current?.slug === item.slug ? 'page' : undefined"
                 @click="mobile = false"
               >
                 <i aria-hidden="true">{{ item.icon }}</i
@@ -238,7 +282,7 @@ onBeforeUnmount(() => {
             @click="openNavigation"
             >☰</Button
           >
-          <span class="crumb">{{ current.name }}</span>
+          <span class="crumb">{{ pageTitle }}</span>
           <div class="tools">
             <Button
               size="sm"
@@ -258,60 +302,64 @@ onBeforeUnmount(() => {
           </div>
         </header>
         <main>
-          <p class="section-name">{{ english ? current.group : current.groupZh }}</p>
-          <h1>
-            {{ current.name }} <small v-if="!english">{{ current.zh }}</small>
-          </h1>
-          <article class="example">
-            <div class="example-toolbar">
-              <h2>{{ tr('用法', 'Usage') }}</h2>
-              <Button
-                size="sm"
-                variant="tertiary"
-                :aria-expanded="codeOpen"
-                @click="codeOpen = !codeOpen"
-                >{{ tr('示例源码', 'Source') }}</Button
-              >
-            </div>
-            <div class="preview"><component :is="views[current.name]" :key="current.slug" /></div>
-            <div v-if="codeOpen" class="source">
-              <Button size="sm" @click="copy">{{
-                copied ? tr('已复制', 'Copied') : tr('复制', 'Copy')
-              }}</Button
-              ><span v-if="copyError" role="status">{{
-                tr(
-                  '源码已选中，可使用系统复制快捷键。',
-                  'Source selected. Use your system copy shortcut.',
-                )
-              }}</span>
-              <pre ref="code"><SourceCode :source="source" /></pre>
-            </div>
-          </article>
-          <PropExamples
-            :name="current.name"
-            :english="english"
-            :selection="property"
-            @select="selectProperty"
-          />
-          <section v-if="api[current.name]?.length" class="api">
-            <h2>API</h2>
-            <table>
-              <thead>
-                <tr>
-                  <th>{{ tr('属性或事件', 'Prop or event') }}</th>
-                  <th>TypeScript</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr v-for="member in api[current.name]" :key="member.name">
-                  <td>{{ member.name }}</td>
-                  <td>
-                    <code>{{ member.type }}</code>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </section>
+          <Overview v-if="isOverview" :english="english" />
+          <Workflows v-else-if="isWorkflows" :english="english" />
+          <template v-else-if="current">
+            <p class="section-name">{{ english ? current.group : current.groupZh }}</p>
+            <h1>
+              {{ current.name }} <small v-if="!english">{{ current.zh }}</small>
+            </h1>
+            <article class="example">
+              <div class="example-toolbar">
+                <h2>{{ tr('用法', 'Usage') }}</h2>
+                <Button
+                  size="sm"
+                  variant="tertiary"
+                  :aria-expanded="codeOpen"
+                  @click="codeOpen = !codeOpen"
+                  >{{ tr('示例源码', 'Source') }}</Button
+                >
+              </div>
+              <div class="preview"><component :is="views[current.name]" :key="current.slug" /></div>
+              <div v-if="codeOpen" class="source">
+                <Button size="sm" @click="copy">{{
+                  copied ? tr('已复制', 'Copied') : tr('复制', 'Copy')
+                }}</Button
+                ><span v-if="copyError" role="status">{{
+                  tr(
+                    '源码已选中，可使用系统复制快捷键。',
+                    'Source selected. Use your system copy shortcut.',
+                  )
+                }}</span>
+                <pre ref="code"><SourceCode :source="source" /></pre>
+              </div>
+            </article>
+            <PropExamples
+              :name="current.name"
+              :english="english"
+              :selection="property"
+              @select="selectProperty"
+            />
+            <section v-if="api[current.name]?.length" class="api">
+              <h2>API</h2>
+              <table>
+                <thead>
+                  <tr>
+                    <th>{{ tr('属性或事件', 'Prop or event') }}</th>
+                    <th>TypeScript</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr v-for="member in api[current.name]" :key="member.name">
+                    <td>{{ member.name }}</td>
+                    <td>
+                      <code>{{ member.type }}</code>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </section>
+          </template>
         </main>
       </div>
     </div>

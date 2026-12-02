@@ -3,10 +3,21 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium, expect } from '@playwright/test';
 import { preview } from 'vite';
+import { verifyWorkflows } from './workflows.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const catalog = JSON.parse(await readFile(resolve(root, 'demo/catalog.json'), 'utf8'));
 const api = JSON.parse(await readFile(resolve(root, 'demo/api.json'), 'utf8'));
+const manifest = JSON.parse(await readFile(resolve(root, 'package.json'), 'utf8'));
+const design = JSON.parse(await readFile(resolve(root, 'design-tokens.json'), 'utf8'));
+const moduleCount = Object.entries(manifest.exports).filter(
+  ([key, entry]) => key !== '.' && typeof entry === 'object' && entry.import,
+).length;
+const tokenCount = new Set(
+  Object.values(design.tokens).flatMap((group) =>
+    Object.values(group).map((token) => token.cssVariable),
+  ),
+).size;
 const source = Object.fromEntries(
   await Promise.all(
     catalog.map(async (item) => [
@@ -133,6 +144,77 @@ async function checkNavigation(page, profile) {
   await expect(page.locator('html')).toHaveAttribute('data-at-theme', expectedTheme);
   await expect(page.locator('main h1').first()).toContainText(destination);
 }
+async function checkOverview(page, profile) {
+  const english = profile.locale === 'en-US';
+  await page.goto(host);
+  await expect(page.locator('main h1')).toHaveCount(1);
+  await expect(page.locator('main h1')).toHaveText('Atelier UI Vue');
+  await expect(page.locator('.sidebar [aria-current="page"]')).toHaveAttribute('href', '#/overview');
+  await expect(page.locator('.overview-stats dd')).toHaveText([
+    String(catalog.length),
+    String(moduleCount),
+    String(api.Form.filter((item) => item.name.startsWith('use')).length),
+    String(tokenCount),
+  ]);
+  const groups = [...new Set(catalog.map((item) => item.group))];
+  const categories = page.locator('.overview-categories button');
+  await expect(categories).toHaveCount(groups.length);
+  for (const [i, group] of groups.entries()) {
+    await categories.nth(i).click();
+    await expect(categories.nth(i)).toHaveAttribute('aria-pressed', 'true');
+    const hrefs = await page
+      .locator('.overview-components a')
+      .evaluateAll((links) => links.map((link) => link.getAttribute('href')));
+    expect(hrefs).toEqual(
+      catalog.filter((item) => item.group === group).map((item) => '#/' + item.slug),
+    );
+  }
+  await page.locator('.overview-components a').first().click();
+  await expect(page.locator('main h1')).toContainText(
+    catalog.find((item) => item.group === groups.at(-1)).name,
+  );
+  await page.goBack();
+  await page.getByRole('button', { name: english ? 'Browse components' : '浏览组件' }).click();
+  await expect(page.locator('#component-directory')).toBeFocused();
+  await page.locator('.overview-playground').getByRole('radio', { name: 'danger' }).click();
+  await page.locator('.overview-sample button').click();
+  await expect(page.locator('.overview-sample output')).toContainText('1');
+  await page.getByRole('button', { name: english ? 'Quick start' : '快速入门' }).click();
+  await expect(page.locator('#quick-start')).toBeFocused();
+  await page
+    .locator('.overview-start')
+    .getByRole('radio', { name: english ? 'Use in a project' : '在项目里使用' })
+    .click();
+  await expect(page.locator('.overview-install')).toContainText(
+    'npm install ../atelier-ui-vue/atelier-ui-vue-' + manifest.version + '.tgz',
+  );
+  await page.locator('.overview-terminal button').click();
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toEqual(
+    'npm ci\nnpm run build\nnpm pack',
+  );
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+  expect(overflow, 'Overview fits viewport').toBeLessThanOrEqual(1);
+  await page.locator('.overview-workflows').click();
+  await expect(page).toHaveURL(/#\/workflows$/);
+  await expect(page.locator('main h1')).toHaveCount(1);
+  await expect(page.locator('main h1')).toHaveText(english ? 'Workflows' : '业务场景');
+  await expect(page.locator('.sidebar [aria-current="page"]')).toHaveAttribute('href', '#/workflows');
+  if (profile.width < 760) {
+    await page.locator('.mobile-toggle').click();
+    await expect(page.locator('.guide-links a[href="#/workflows"]')).toBeFocused();
+    const difference = await page
+      .locator('.guide-links a')
+      .first()
+      .evaluate((link) => {
+        const box = link.getBoundingClientRect(),
+          icon = link.querySelector('svg').getBoundingClientRect();
+        return Math.abs(box.top + box.height / 2 - icon.top - icon.height / 2);
+      });
+    expect(difference, 'Mobile guide icon alignment').toBeLessThanOrEqual(1);
+    await page.keyboard.press('Escape');
+    await expect(page.locator('.mobile-toggle')).toBeFocused();
+  }
+}
 async function checkProfile(profile) {
   const name = profile.width + '-' + profile.locale + '-' + profile.theme;
   const ctx = await browser.newContext({
@@ -160,6 +242,14 @@ async function checkProfile(profile) {
     if (response.status() >= 400) record(name, route, response.status() + ' ' + response.url());
   });
   try {
+    route = 'overview';
+    try {
+      await checkOverview(page, profile);
+      route = 'workflows';
+      await verifyWorkflows(page, profile);
+    } catch (error) {
+      record(name, route, error.message);
+    }
     for (const item of catalog) {
       route = item.slug;
       try {
@@ -167,14 +257,20 @@ async function checkProfile(profile) {
         await expect(page.locator('html')).toHaveAttribute('lang', profile.locale);
         await expect(page.locator('html')).toHaveAttribute('data-at-theme', profile.theme);
         await expect(page.locator('.workspace > main > h1')).toContainText(item.name);
-        await expect(page.locator('.sidebar [aria-current=page]')).toHaveAttribute('href', '#/' + item.slug);
+        await expect(page.locator('.sidebar [aria-current=page]')).toHaveAttribute(
+          'href',
+          '#/' + item.slug,
+        );
         await page.locator('.preview > *').first().waitFor({ state: 'attached' });
         await page.locator('.example-toolbar button').click();
-        await expect(page.locator('.source pre code')).toHaveText(source[item.slug], { useInnerText: false });
+        await expect(page.locator('.source pre code')).toHaveText(source[item.slug], {
+          useInnerText: false,
+        });
         if (api[item.name]?.length)
           await expect(page.locator('.api tbody tr')).toHaveCount(api[item.name].length);
         const width = await page.evaluate(() => [document.documentElement.scrollWidth, innerWidth]);
-        if (width[0] > width[1] + 1) throw new Error('Document overflows horizontally: ' + width.join(' > '));
+        if (width[0] > width[1] + 1)
+          throw new Error('Document overflows horizontally: ' + width.join(' > '));
         await page.locator('.example-toolbar button').click();
       } catch (error) {
         record(name, route, error.message);
@@ -192,7 +288,9 @@ async function checkProfile(profile) {
   console.log(name + ': ' + catalog.length + ' routes checked');
 }
 try {
-  browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
+  browser = await chromium.launch(
+    process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {},
+  );
   // Clipboard is shared by browser contexts. Check profiles in series so copied code can be verified.
   for (const profile of profiles) await checkProfile(profile);
 } finally {
@@ -205,5 +303,5 @@ if (issues.length) {
 } else
   console.log(
     catalog.length * profiles.length +
-      ' production routes and four navigation, search, clipboard and persistence scenarios passed',
+      ' component routes plus overview, workflows, navigation, search, clipboard and persistence in four configurations passed',
   );
