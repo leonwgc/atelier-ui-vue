@@ -14,7 +14,7 @@ export default defineConfig({
   plugins: [vue()],
   build: {
     lib: { entry },
-    rollupOptions: {
+    rolldownOptions: {
       external: (id) => id === 'vue' || (!id.includes('?') && id.endsWith('.css')),
       output: ['es', 'cjs'].map((format) => ({
         format: format as 'es' | 'cjs',
